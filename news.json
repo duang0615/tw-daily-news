@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-10T20:38:19.542740+08:00",
-  "count": 162,
+  "generated_at": "2026-12-11T21:20:19.751562+08:00",
+  "count": 160,
   "sources": [
     {
       "name": "證交所·新聞",
       "ok": true,
-      "n": 5,
+      "n": 1,
       "note": "官方 OpenAPI",
-      "msg": "5 則（原始 806，過期 801，雜訊 0）"
+      "msg": "1 則（原始 807，過期 806，雜訊 0）"
     },
     {
       "name": "證交所·重大訊息",
       "ok": true,
       "n": 25,
       "note": "上市公司每日重大訊息",
-      "msg": "25 則（原始 118，過期 0，雜訊 0）"
+      "msg": "25 則（原始 134，過期 0，雜訊 0）"
     },
     {
       "name": "櫃買·重大訊息",
       "ok": true,
       "n": 25,
       "note": "上櫃公司每日重大訊息",
-      "msg": "25 則（原始 58，過期 0，雜訊 0）"
+      "msg": "25 則（原始 63，過期 0，雜訊 0）"
     },
     {
       "name": "期交所·公告",
       "ok": true,
-      "n": 5,
+      "n": 7,
       "note": "官方 RSS",
-      "msg": "5 則（原始 30，過期 25，雜訊 0）"
+      "msg": "7 則（原始 30，過期 23，雜訊 0）"
     },
     {
       "name": "期交所·新聞稿",
@@ -42,14 +42,14 @@
       "ok": true,
       "n": 25,
       "note": "官方 RSS",
-      "msg": "25 則（原始 100，過期 0，雜訊 0）"
+      "msg": "25 則（原始 96，過期 0，雜訊 0）"
     },
     {
       "name": "鉅亨網·頭條",
       "ok": true,
       "n": 25,
       "note": "官方 RSS",
-      "msg": "25 則（原始 100，過期 0，雜訊 15）"
+      "msg": "25 則（原始 96，過期 0，雜訊 0）"
     },
     {
       "name": "MoneyDJ",
@@ -68,436 +68,788 @@
   ],
   "items": [
     {
-      "title": "Fed升息1碼不夠明年會加碼！台股恐再探底？野村曝3大築底訊號 點名撐盤「新主角」",
-      "link": "https://news.cnyes.com/news/id/6689397",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "Fed 昨升息1碼，2027年底利率中位數上修至4.6%，高利率環境將續壓抑科技股評價。 台股評價已回落至14.2倍、融資市值比降至0.32%，10月上市櫃營收6.86兆元，築底訊號浮現。 野村指GPU租用價11月後回升，AI需求未降溫，資金聚焦ASIC、電力、CCL/PCB等供應鏈。",
-      "time": "2026-12-10T20:36:17+08:00"
-    },
-    {
-      "title": "中信金傳併安泰銀 駱怡君：驚訝、祝福 王道銀不怕競爭也不急著賣",
-      "link": "https://news.cnyes.com/news/id/6689314",
+      "title": "智慧創新算力中心預計2029年啟用 國科會：為台灣下階段AI發展奠定基礎",
+      "link": "https://news.cnyes.com/news/id/6690982",
       "source": "鉅亨網·台股",
       "category": "媒體新聞",
-      "summary": "駱怡君稱看到中信金擬併安泰銀消息「驚訝、祝福」，認為將為台灣金融業併購開啟想像空間。 王道銀不擔心「大者恆大」競爭，將續走精品化、利基型路線，強調永續金融與女性創業家業務。 經營權現階段不列選項；併購標的限金融業、重互補與合理價格，並評估證券業及海外執照布局。",
-      "time": "2026-12-10T20:21:00+08:00"
+      "summary": "沙崙「智慧創新算力中心」今動土，國科會主委吳誠文指2029年啟用 中心位於沙崙AI產業專區，將與2025年12月啟用的南科「國網雲端算力中心」串聯 國科會稱將擴充自主運算能量，支援科研、產業開發與主權AI生態系",
+      "time": "2026-12-11T20:33:41+08:00"
     },
     {
-      "title": "盤中速報 - ApeCoin大漲13.12%，報0.0483美元",
-      "link": "https://news.cnyes.com/news/id/6689393",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "ApeCoin(APE)在過去 24 小時內漲幅超過13.12%，最新價格0.0483美元，總成交量達0.06億美元，總市值0.36億美元，目前市值排名第 113 名。近 1 日最高價：0.0516美元，近 1 日最低價：0.0427美元，流通供給量：752,651,515。ApeCoin (APE",
-      "time": "2026-12-10T20:20:23+08:00"
-    },
-    {
-      "title": "DeepSeek傳搶登上海科創板！估值衝2500億美元 拚明年中掛牌",
-      "link": "https://news.cnyes.com/news/id/6689348",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "路透稱DeepSeek規劃上海IPO，目標2027年2月前遞件、同年中登科創板，估值瞄準2,500億美元。 若成行，估值較10月募資後近3倍；公司6月募資74億美元、10月募資逾1,000億元人民幣，投後約900億美元。 DeepSeek獲騰訊與國家級AI基金支持，營收仍約年10億美元。",
-      "time": "2026-12-10T20:20:04+08:00"
-    },
-    {
-      "title": "北基11月受去年基期較高影響年月雙減 前11月營收118億創同期新高",
-      "link": "https://news.cnyes.com/news/id/6689371",
+      "title": "〈鑫科法說〉FOPLP載板明年放量、產能倍增 新合金材料切入國際大廠",
+      "link": "https://news.cnyes.com/news/id/6691089",
       "source": "鉅亨網·台股",
       "category": "媒體新聞",
-      "summary": "北基11月營收7.88億元，月減4.64%、年減39.47%，因去年同期「水星光」建案交屋墊高基期 累計1-11月合併營收118.26億元、年增19.54%，改寫歷年同期新高 油品、土地建設與綠能三軌並進；全台加油站83站、太陽光電131MW，並續推資產活化",
-      "time": "2026-12-10T20:10:28+08:00"
+      "summary": "中鋼(2002-TW)子公司鑫科(3663-TW)今(11)日召開法說，針對外界關注的面板級扇出型封裝(FOPLP)材料，公司表示，除了既有面板大廠客戶外，歐美已有兩至三家客戶通過小量驗證，訂單規模也逐步擴大，已啟動載板產能擴充計畫，預計明年第二季至第三季產能倍增。 鑫科表示，公司持續精進載板平坦",
+      "time": "2026-12-11T20:23:19+08:00"
     },
     {
-      "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
-      "link": "https://news.cnyes.com/news/id/6688560",
-      "source": "鉅亨網·頭條",
+      "title": "公股龍頭報喜！兆豐金前11月大賺355億EPS 2.4元改寫同期新高 非銀行獲利暴增逾4成",
+      "link": "https://news.cnyes.com/news/id/6691043",
+      "source": "鉅亨網·台股",
       "category": "媒體新聞",
-      "summary": "外資11月連3月淨賣出亞洲股，七大市場合計賣超266.6億美元，12月再賣24.6億美元。 台股11月遭賣超330.5億美元、南韓97.8億美元，兩市合計撤資428.3億美元；AI投資與資料中心不確定性加劇賣壓。 印度11月獲外資淨買超166.9億美元創高。",
-      "time": "2026-12-10T20:10:13+08:00"
+      "summary": "兆豐金前11月稅後純益355.26億年增10.79%EPS 2.4元皆創同期高。 兆豐銀前11月稅後純益289.40億年增9.24%；息收收益年增17%，手收淨收益年增21%。 非銀行前11月獲利75.38億元年增40.63%，占比升至20.66%；兆豐證券年增62.36%，票券、產險也雙位數成長。",
+      "time": "2026-12-11T20:13:03+08:00"
     },
     {
-      "title": "盤中速報 - IOTX大跌20.61%，報0.00415美元",
-      "link": "https://news.cnyes.com/news/id/6689368",
-      "source": "鉅亨網·頭條",
+      "title": "鈴木加速布局次世代公共交通 eVTOL、自駕BEV雙軌並進 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yZGc0TVNPY21sdGlnTDlyMEp0Yk4ySjVnNDl1cXdkWktvSGVOa3p4RVBZbVFaTlktTFZwZ1pmYzRmT2Q1ZW5XQjdZMWdJT0VqSlRHV3ZNYnNEVlBvbkpxVXRPaGM2SVQ3ckc0?oc=5",
+      "source": "DigiTimes",
       "category": "媒體新聞",
-      "summary": "IOTX(IOTX)在過去 24 小時內跌幅超過20.61%，最新價格0.00415美元，總成交量達0.19億美元，總市值0.39億美元，目前市值排名第 111 名。近 1 日最高價：0.006美元，近 1 日最低價：0.00377美元，流通供給量：9,441,368,979。IOTX (IoTeX",
-      "time": "2026-12-10T20:05:23+08:00"
+      "summary": "鈴木加速布局次世代公共交通 eVTOL、自駕BEV雙軌並進 DIGITIMES",
+      "time": "2026-12-11T20:00:00+08:00"
     },
     {
-      "title": "「Fed賣權」時代落幕？《巴隆》解讀華許態度：抗通膨比撐住美股重要",
-      "link": "https://news.cnyes.com/news/id/6687829",
+      "title": "碳交所ETS試行平台啟動 2027將規劃台積電等19家企業試行拍賣",
+      "link": "https://news.cnyes.com/news/id/6690983",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "碳交所、證交所啟動TW ETS試行平台，台灣碳定價邁入多元碳定價時代 2027年起由19家企業綠色成長聯盟優先參與試行拍賣，含台積電、聯電、日月光等 環境部指將從碳定價走向碳市場、碳金融，盼提升減碳誘因與國際競爭力",
+      "time": "2026-12-11T19:56:37+08:00"
+    },
+    {
+      "title": "高技4Q26伺服器訂單遇亂流 盼2027年迎高階網通新品效益 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Sd1NiUk1qLXRqemFSd1QydUppVmEyZFZoRWZveTBnU3pPd21hYmtMZXlxOFp2RldHM2w2T2RaN2Qwbnc4S2otT0t2VnNBMUhVQ19oWlJrREh0TVNWTktuUDM1eUh5a3U0NXdV?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "高技4Q26伺服器訂單遇亂流 盼2027年迎高階網通新品效益 DIGITIMES",
+      "time": "2026-12-11T19:40:00+08:00"
+    },
+    {
+      "title": "耀勝轉型過渡期營運承壓 2027年開發AI伺服器電源磁性元件 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OTTRnRldYeVlaWUVZa1NkVGtuYmUyUThSWS1rcE4wRExRUUNNS1RtRTl2aTZyX0s3T21KVXF2WGsyaFNuaVhubVQzR2ZJOGF2WWZqRy1RRlJLTVB3MFhCdFNVc0k4X2gwbVFZ?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "耀勝轉型過渡期營運承壓 2027年開發AI伺服器電源磁性元件 DIGITIMES",
+      "time": "2026-12-11T19:38:00+08:00"
+    },
+    {
+      "title": "三星Galaxy Z Fold8南韓評價完勝iPhone Duo 蘋果生態系仍是誘因 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVRm5JaFUycjc0b1daRTNGQjJIaUJwN3FqMGs2d3NSbmhUZkhkeWVZWlEtbEtZWmlwVGpuWF9ycC0yWFdZNjR5SzFTV080d0tfQVVKWnN3aUQ1MFp2RnZmOERfRnFMUndYSTQ0?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "三星Galaxy Z Fold8南韓評價完勝iPhone Duo 蘋果生態系仍是誘因 DIGITIMES",
+      "time": "2026-12-11T19:34:00+08:00"
+    },
+    {
+      "title": "〈麗臺法說〉前11月營收、獲利雙破歷年新高 明年衝刺自有AI方案與海外SI布局",
+      "link": "https://news.cnyes.com/news/id/6690985",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "麗臺截至11月營收與獲利雙創歷史新高，前三季EPS 6.8元，11/18完成逾8億元私募現增 增資後第三季末每股淨值升至25.18元，年底可望站上30元，且目前維持零負債 明年轉型整體解決方案供應商，鎖定韓國與東南亞SI夥伴，自有產品毛利率目標15%至25%",
+      "time": "2026-12-11T19:32:29+08:00"
+    },
+    {
+      "title": "〈麗臺法說〉美BIS新令卡關出口 麗臺：聚焦企業端受影響極小、遭市場錯殺",
+      "link": "https://news.cnyes.com/news/id/6690960",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "梁傳杰稱BIS 11月19日新出口管制也約束代理商，台灣自此出貨須重拿新證明，否則海關不放行。 麗臺主力在企業端與工作站，銷台灣輝達營收僅約1%；高階AI伺服器禁運傳聞對公司幾乎無影響。 Neocloud多層轉包出貨恐卡關1至2個月，影響可由AI廠季報庫存與12月營收觀察。",
+      "time": "2026-12-11T19:31:06+08:00"
+    },
+    {
+      "title": "智慧算力中心動土 賴清德：10年內帶動千億美元公司投資、建置2GW算力設備",
+      "link": "https://news.cnyes.com/news/id/6690995",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "賴清德出席台南沙崙智慧創新算力中心動土，推動「AI新十大建設」帶動大南方新矽谷 將推「台灣智慧國家行動方案」，10年公私協力投資1,000億美元，建置至少2GW先進算力 方案含主權AI、強化關鍵技術與產業轉型，助中小微企業及醫療、交通、公共服務智慧化",
+      "time": "2026-12-11T18:59:45+08:00"
+    },
+    {
+      "title": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元",
+      "link": "https://news.cnyes.com/news/id/6684551",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "晟德(4123-TW)今(11)日指出，其轉投資公司上海寶濟藥業(2659-TW)宣布，與復星醫藥旗下復星曜泓(江蘇)醫藥科技簽署授權協議，將急重症自身免疫疾病新藥KJ103於大中華區包括中、港、澳、台的獨家商業化權利授權予給復星曜泓。晟德指出，此次授權總金額達人民幣11.25億元(約新台幣55.7",
+      "time": "2026-12-11T18:58:48+08:00"
+    },
+    {
+      "title": "〈星展銀新總座上任〉業績達台灣GDP兩倍！新任總座林子聰上任 聚焦三大核心成長",
+      "link": "https://news.cnyes.com/news/id/6669151",
       "source": "鉅亨網·頭條",
       "category": "媒體新聞",
-      "summary": "Fed周三一致升息1碼，華許稱政策考驗在能否讓一般民眾受益，不只看華爾街。 官員預期2027年再升息2至3次、僅1人預期降息，且通膨恐到2029年才回2%。 華許強調通膨侵蝕購買力，升息或推高短期成本但可壓低長期借貸成本。",
-      "time": "2026-12-10T20:00:06+08:00"
+      "summary": "林子聰2027年1月1日接任星展台灣總經理，黃思翰2027年3月1日轉任星展香港總經理 陳淑珊定調新任總座KPI為GDP成長率2倍；林子聰聚焦支付、財富管理、企業金融 星展基金會在台累計承諾逾新台幣7.1億元，今年嘉惠逾24萬名弱勢民眾",
+      "time": "2026-12-11T18:58:01+08:00"
+    },
+    {
+      "title": "永捷前11月營收20.89億元、年增57.35％ 單月、前11月營收雙雙創新高",
+      "link": "https://news.cnyes.com/news/id/6691014",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "永捷11月營收1.93億元，月增12.21%、年增14.68%，前11月營收20.89億元、年增57.35%，並已超越2025年全年營收。 受POLY及水性環保產品出貨增溫，帶動高機能鞋材與環保型PU樹脂增加，並受建案交屋貢獻。 第3季毛利率升至25.75%，麻豆廠反應槽擴建估2027年Q3投產。",
+      "time": "2026-12-11T18:55:30+08:00"
+    },
+    {
+      "title": "〈星展銀新總座上任〉台灣金融併購潮再起？星展總座笑回「看緣分」 親揭併購3條件",
+      "link": "https://news.cnyes.com/news/id/6672932",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "星展銀台灣總經理黃思翰稱，未來在台併購「看緣分」，若符合策略與業務版圖會評估。 星展集團陳淑珊揭併購三鐵律：策略方向、文化融合、價格合理。 併購花旗消金後，星展台灣前三季總收入297億元、稅後盈餘近103億元，創新高。",
+      "time": "2026-12-11T18:33:21+08:00"
+    },
+    {
+      "title": "本公司交易人個人資料查詢系統、APP、電子報與本公司官網部分網頁因系統維護將短暫停止服務，造成不便，尚祈見諒。",
+      "link": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=1&idx=17567",
+      "source": "期交所·公告",
+      "category": "官方公告",
+      "summary": "本公司交易人個人資料查詢系統、APP、電子報與本公司官網部分網頁因系統維護將短暫停止服務，造成不便，尚祈見諒。",
+      "time": "2026-12-11T18:26:44+08:00"
+    },
+    {
+      "title": "吉晟生技今起競拍、12月16日開始申購 預計12月29日掛牌上櫃",
+      "link": "https://news.cnyes.com/news/id/6684550",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "吉晟生技今(11)日指出，此次採取競價拍賣併同公開申購承銷，對外公開承銷總數6,570千股，其中5,256千股採競價拍賣，競拍底價為每股28元，今天開始至12月15競拍，於12月17日開標。公開申購方面，預計12月16日開始公開申購，暫訂承銷價為36.4元，預計12月29日掛牌上櫃。",
+      "time": "2026-12-11T18:24:00+08:00"
+    },
+    {
+      "title": "美晶片管制與AI疑慮籠罩 馬來西亞股市創疫情以來最長連跌紀錄",
+      "link": "https://news.cnyes.com/news/id/6690917",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美方升級AI晶片出口管制，加上對輝達前景疑慮，拖累馬來西亞股市連跌9日，創2020年2月來最長跌勢。 富時馬股本月迄今跌4.8%，令吉自11月初兌美元貶2.6%，外資需求疲弱與大選前政治風險加劇壓力。 市場關注10月工業生產、製造業銷售與砂拉越州選舉；Fed利率不確定性及美元走強續壓區域買盤。",
+      "time": "2026-12-11T18:21:48+08:00"
+    },
+    {
+      "title": "iQuote-MoneyDJ理財網 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb3h1ZU9mU0N2MVl6Z2s1RUo0cHZ5VW1WdklkNFpGZlp3MHoxRFhUSW1WRFZkMnpuSEJnRWF4ZXhhMXdtYW1XVldWMHFFXzY0cU1KYkRUYUlsN0QxTFUxVjh1c0tJSzdHM2tCS3FqbEdCRC1xUkpPZVZDa1lTQ0pfQ2QzNVE?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "iQuote-MoneyDJ理財網 MoneyDJ",
+      "time": "2026-12-11T18:05:04+08:00"
+    },
+    {
+      "title": "外匯速報 - 瑞郎/日元(CHFJPY) 大漲0.78%，報188.28元",
+      "link": "https://news.cnyes.com/news/id/6690928",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "截至台北時間11日18:00，瑞郎/日元上漲1.45點漲幅達0.78%，暫報188.28點。歷史漲跌幅近 1 月：-2.81%近 1 週：-0.97%近 3 月：-1.58%近 6 月：-6.86%今年以來：-5.44%瑞郎/日元近90天正相關的前3貨幣對",
+      "time": "2026-12-11T18:00:27+08:00"
+    },
+    {
+      "title": "梁傑財紐約地鐵遇害案持續發酵！川普簽行政命令：未成年重犯加重量刑 開除在校或學校活動中實施暴力犯罪的学生",
+      "link": "https://news.cnyes.com/news/id/6690490",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "中國廚師梁傑財11月25日紐約布魯克林地鐵遭3少年圍毆，苦撐9天後不治。 17歲嫌犯被控謀殺送成人法庭；12歲少年僅能在家庭法院受審，最高拘禁18個月。 川普簽行政令推動少年暴力犯罪按成人追責，並促聯邦加強地鐵巡邏；紐約地鐵今年死亡已10人。",
+      "time": "2026-12-11T18:00:09+08:00"
+    },
+    {
+      "title": "盤中速報 - API3大跌11.92%，報0.152美元",
+      "link": "https://news.cnyes.com/news/id/6690916",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "API3(API3)在過去 24 小時內跌幅超過11.92%，最新價格0.152美元，總成交量達0.05億美元，總市值0.13億美元，目前市值排名第 161 名。近 1 日最高價：0.195美元，近 1 日最低價：0.148美元，流通供給量：86,421,978。API3(API3幣)是API3專案",
+      "time": "2026-12-11T17:50:29+08:00"
+    },
+    {
+      "title": "印度迎SiC基板晶圓投資 CUMI攜英飛凌1.41億美元設廠 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tUk5lSGlFRi0yaFVuV3c2RnItOHEtZmV4aXFCMUVLU1R6MVZrZDlwU2dTMmozN19lSWEzbTV4S0FZN3YzOTRDZG9BaTM1dTRRbndPeEgwZEZWNENXWU85LWE2LUN2cW5CMWg0?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "印度迎SiC基板晶圓投資 CUMI攜英飛凌1.41億美元設廠 DIGITIMES",
+      "time": "2026-12-11T17:36:00+08:00"
+    },
+    {
+      "title": "盤中速報 - UMA大跌27.48%，報0.22美元",
+      "link": "https://news.cnyes.com/news/id/6690862",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "UMA(UMA)在過去 24 小時內跌幅超過27.48%，最新價格0.22美元，總成交量達0.10億美元，總市值0.20億美元，目前市值排名第 144 名。近 1 日最高價：0.34美元，近 1 日最低價：0.22美元，流通供給量：91,913,900。歷史漲跌幅 近 1 週：+4.30%",
+      "time": "2026-12-11T17:35:24+08:00"
+    },
+    {
+      "title": "〈航運指數〉SCFI連3漲 歐洲線運價彈升約1成 拚談出長約好價",
+      "link": "https://news.cnyes.com/news/id/6690849",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "SCFI今續漲109.19點至3715.63點，周漲3.03%，歐洲線大漲、美西線續弱。 遠東到歐洲每FEU漲644美元至4707美元；地中海漲575美元至6639美元。 陽明稱12月歐洲現貨價高，有利2027年長約價高於今年，農曆年前運價可期。",
+      "time": "2026-12-11T17:28:34+08:00"
+    },
+    {
+      "title": "攸泰衛星應用營收倍增 深化邊緣AI技術拓新興應用",
+      "link": "https://news.cnyes.com/news/id/6690846",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "攸泰衛星應用第三季營收年增175.7%，占比升至12.1%；美國子公司併購帶動其他應用年增164.7%。 攸泰明年續拓海事、衛星通訊、智慧強固移動與無人載具，並結合Edge AI加速新產品商業化。",
+      "time": "2026-12-11T17:18:45+08:00"
+    },
+    {
+      "title": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過16.47億美元，BETA(BETA)24小時漲幅達64%",
+      "link": "https://news.cnyes.com/news/id/6690845",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "指標幣種：比特幣(BTC)現報價格46,555.67美元，24小時漲跌幅-2.26%；以太幣(ETH)現報價格1,441.27美元，24小時漲跌幅-1.04%。亮點幣種：USDC(USDC)24小時成交量達16.47億美元；比特幣(BTC)24小時成交量達13.63億美元；以太幣(ETH)24小時成",
+      "time": "2026-12-11T17:15:18+08:00"
+    },
+    {
+      "title": "〈台幣〉股匯雙殺！外資提款逾501億落跑 央行阻貶力守33.1元防線收33.096元",
+      "link": "https://news.cnyes.com/news/id/6673179",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "美股重挫、外資提款衝擊，股匯市雙殺，台幣收33.096元、貶8.8分，台股重挫2065.73點。 新台幣早盤最低觸及33.115元，午後外資持續匯出，一度重貶1.22角，央行調節後收斂跌幅。 台股終場收36814.39點，成交值5761.73億；三大法人賣超707.89億，外資賣超501.88億。",
+      "time": "2026-12-11T17:14:06+08:00"
+    },
+    {
+      "title": "〈台幣〉股匯雙殺！外資提款逾501億落跑 央行手阻貶力守33.1元防線收33.096元",
+      "link": "https://news.cnyes.com/news/id/6673179",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美股重挫、外資提款衝擊，股匯市雙殺，台幣收33.096元、貶8.8分，台股重挫2065.73點。 新台幣早盤最低觸及33.115元，午後外資持續匯出，一度重貶1.22角，央行調節後收斂跌幅。 台股終場收36814.39點，成交值5761.73億；三大法人賣超707.89億，外資賣超501.88億。",
+      "time": "2026-12-11T17:14:06+08:00"
+    },
+    {
+      "title": "主動式ETF期貨12月14日上市─主動投資再進化 多空布局更靈活",
+      "link": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/主動式ETF期貨12月14日上市.pdf",
+      "source": "期交所·新聞稿",
+      "category": "官方公告",
+      "summary": "主動式ETF期貨12月14日上市─主動投資再進化 多空布局更靈活",
+      "time": "2026-12-11T17:10:34+08:00"
+    },
+    {
+      "title": "外匯速報 - 紐元/美元(NZDUSD) 大漲0.8%，報0.5398元",
+      "link": "https://news.cnyes.com/news/id/6690842",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "截至台北時間11日17:10，紐元/美元上漲0.0043點漲幅達0.8%，暫報0.5398點。歷史漲跌幅近 1 月：-4.41%近 1 週：-0.70%近 3 月：-7.64%近 6 月：-7.58%今年以來：-7.00%紐元/美元近90天正相關的前3貨幣對",
+      "time": "2026-12-11T17:10:23+08:00"
+    },
+    {
+      "title": "伊朗戰爭開打9個月 穆迪估美國每戶家庭多支出2337美元",
+      "link": "https://news.cnyes.com/news/id/6690617",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "伊朗戰爭9個月，Moody's估美國家庭平均多負擔2,337美元 其中能源費用占1,408美元；統計未納Fed後續升息1碼衝擊 白宮稱衝擊屬暫時性，將以減稅等政策減輕民眾負擔",
+      "time": "2026-12-11T17:10:05+08:00"
+    },
+    {
+      "title": "盤後速報 - 主動摩根台灣鑫收(00401A)次交易(14)日除息0.13元，參考價10.55元",
+      "link": "https://news.cnyes.com/news/id/6690840",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "主動摩根台灣鑫收(00401A-TW)次交易(14)日將進行除息交易，其中每股配發現金股利0.13元。首日參考價為10.55元，相較今日收盤價10.68元，息值合計為0.13元，股息殖利率1.25%。歷史股利發放 除權息日 除權息前",
+      "time": "2026-12-11T17:05:23+08:00"
+    },
+    {
+      "title": "智邦新竹縣「國際AI智慧園區」產業專區二興建商辦大樓-簽訂工程承攬合約，計約58億元- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNjUyb1JRbEhWMExuanN2c2JzRk8xUDBBazBCaDM4MDBPQ2VMUlVWVGRtSnZOSDlHb2lPakVSZVV0OEJLSXBNaVRiV1dQbW9HblQ1cHg4X2VYU0pZM3k1TVBzcFJIaWV3ckVzS2tWSEdYZW1OX1NqVGt5dGxlSjJWR01kNjFMY2VSY3pSaV9qUHlFQQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "智邦新竹縣「國際AI智慧園區」產業專區二興建商辦大樓-簽訂工程承攬合約，計約58億元- 新聞 MoneyDJ",
+      "time": "2026-12-11T17:04:00+08:00"
+    },
+    {
+      "title": "2026年誰打敗0050？台股ETF績效前10強出爐，連高息與ESG市值型也入榜",
+      "link": "https://news.cnyes.com/news/id/6690830",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "截至2026/12/9，台股原型ETF前十名平均報酬59.12%，入榜門檻49.33%，冠軍00947台新臺灣IC設計67.08%。 前7名全由IC設計、晶圓製造、半導體與新科技主題包辦，平均YTD 61.72%，AI晶片與先進製程成績效主引擎。",
+      "time": "2026-12-11T17:02:31+08:00"
+    },
+    {
+      "title": "Fed鷹派升息、科技股暴跌帶動避險買盤！美債需求增 可望連三日上漲",
+      "link": "https://news.cnyes.com/news/id/6690718",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Fed鷹派升息、NVDA防堵晶片走私再打擊AI交易，投資人轉向美債避險，價格可望連3天上漲 台灣、南韓、日本股市周五領跌亞洲；10年期美債殖利率降4個基點至4.87%，5年期降至4.72% BofA估Fed將在接連幾次會議升息，2年期美債殖利率仍有上升空間，殖利率曲線恐再趨平",
+      "time": "2026-12-11T17:00:09+08:00"
+    },
+    {
+      "title": "《韓股》AI疑慮拖累 KOSPI重挫5.36% - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRUVCZG40ajFQRXhSMnhyV1U0cUVGV0E3QUx5R21IdmtPVVBEaldyMmtYcDNQZnEyN0tfbmJDS29oOWpYalBNR0Z6dXZZTFV5ZW02Ynlpa0s0Y2xYVGFEWkFrenNhb09RVWRQR3h2aFNCRFd5d295VE5WRlpWYU9BbUIyV1hTd3luazU5WTN3Tjd2dw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《韓股》AI疑慮拖累 KOSPI重挫5.36% MoneyDJ",
+      "time": "2026-12-11T17:00:00+08:00"
+    },
+    {
+      "title": "〈稅收統計〉日均量破兆助攻！證交稅連16紅 前11月總稅收近4.5兆年增25.6%",
+      "link": "https://news.cnyes.com/news/id/6690794",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "前11月全國賦稅收入4兆4988億元，年增25.6%，達全年預算97.3%。 證交稅連16紅，前11月6094億元年增1.3倍；11月單月511億元、年增54.9%。 新版財劃法上路後，中央前11月實徵2兆9877億元年增13.4%，地方增71.7%至1兆3694億元。",
+      "time": "2026-12-11T16:59:11+08:00"
+    },
+    {
+      "title": "記憶體漲價推升頂規舊機殘值 11月二手機回收價排行vivo稱霸、華碩ROG電競機雙雙進榜",
+      "link": "https://news.cnyes.com/news/id/6690770",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "11月二手機回收榜由非蘋高階旗艦主導，vivo X300 Ultra月增1,950元居冠。 vivo包辦前三名，OPPO Find X8 Pro與ROG Phone 9、8也同步補漲。 傑昇通信指新旗艦上市、雙11與年末換機潮帶動回收價走高，但通路備貨趨緩後，後續恐回歸常態折舊。",
+      "time": "2026-12-11T16:50:05+08:00"
+    },
+    {
+      "title": "Meta AI逼近「讀心術」！光靠腦部掃描 就能重建人類所見所聞",
+      "link": "https://news.cnyes.com/news/id/6690169",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Meta發表Brain Perception Decoder，分析4名志願者觀看影片時的fMRI腦部活動，可重建影像、聲音與對話。 訓練數據來自《六人行》前六季、3部電影與《Life》等逾60小時影音。 目前仍難完整還原細節與個體差異大；未微調僅達專屬模型41%至55%，微調5%可達77%至90%。",
+      "time": "2026-12-11T16:40:02+08:00"
+    },
+    {
+      "title": "2026高股息ETF績效與配息雙榜揭曉！5檔跑贏大盤，這檔ETF全年殖利率衝破17%",
+      "link": "https://news.cnyes.com/news/id/6690790",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "00939今年以來報酬率56.88%居高股息ETF冠軍，00878、00918、00929也都跑贏0050。 2026/12/10統計顯示，00918全年累計配息5.18元、殖利率17.57%，同時拿下配息王與績效雙強。",
+      "time": "2026-12-11T16:37:36+08:00"
+    },
+    {
+      "title": "紅海復航近7成 陽明：明年歐美線長約價仍有望高於今年",
+      "link": "https://news.cnyes.com/news/id/6690791",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "陽明稱歐線現貨價12月偏高，2027年長約價有望高於今年；美國線3至4月談約，也看升。 第一季農曆年前出貨潮升溫，1月運價可望走升，塞港問題估延續至2月。 紅海復航與新船下水仍添供給壓力，通過紅海航班恢復至68%。",
+      "time": "2026-12-11T16:35:47+08:00"
+    },
+    {
+      "title": "〈港股盤後〉恒指跌0.88% 科指逆勢升0.31% MINIMAX暴漲超22%",
+      "link": "https://news.cnyes.com/news/id/6690526",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "港股主要指數周五(11日)走勢分化，恒生指數低開後一度深挫531點至21,892點，隨後跌幅顯著收窄，終場收跌0.88%或197點，報22,227點，二萬二大關失而復得；國企指數微跌0.11%，收報7,533點；恒生科技指數則逆勢上揚0.31%，收報3,560點。大市全日成交額達2,143億港元。",
+      "time": "2026-12-11T16:34:09+08:00"
+    },
+    {
+      "title": "焦點速報 - 美元指數(DXY) 大跌0.47%，報105.174點",
+      "link": "https://news.cnyes.com/news/id/6690786",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "截至台北時間11日16:20，美元指數下跌0.5點跌幅達0.47%，暫報105.174點。歷史漲跌幅近 1 月：+2.37%近 1 週：-0.37%近 3 月：+5.63%近 6 月：+4.62%今年以來：+6.44%美元指數貨幣組成 幣別 匯率",
+      "time": "2026-12-11T16:30:20+08:00"
+    },
+    {
+      "title": "外匯速報 - 美元/瑞郎(USDCHF) 大跌0.84%，報0.8574元",
+      "link": "https://news.cnyes.com/news/id/6690785",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "截至台北時間11日16:30，美元/瑞郎下跌0.0073點跌幅達0.84%，暫報0.8574點。歷史漲跌幅近 1 月：+4.77%近 1 週：+1.48%近 3 月：+6.36%近 6 月：+8.14%今年以來：+9.07%美元/瑞郎近90天正相關的前3貨幣對",
+      "time": "2026-12-11T16:30:20+08:00"
+    },
+    {
+      "title": "〈陸股盤後〉滬指跌0.65%險守三千六大關 周線仍漲0.3% 周K三連紅",
+      "link": "https://news.cnyes.com/news/id/6690643",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "A股午後拉升後回落，三大指數終場收黑；上證守住3600點，周線漲約0.3%，連3周走漲 盤面消費餐飲旅遊、電力與DeepSeek概念走強，貴金屬、華為算力、CPO與光刻機族群回落 中金、中信建投與國盛稱中央經濟工作會議強化穩市、AI+、六張網與內需修復，關注兩會政策落地",
+      "time": "2026-12-11T16:30:06+08:00"
+    },
+    {
+      "title": "升息還沒完?美股在跌甚麼？",
+      "link": "https://news.cnyes.com/news/id/6690769",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "聯準會升息一碼，點陣圖顯示明年可能再升兩碼；11月通膨降溫但核心物價仍慢慢放緩。 AI新雲業者Nscale因融資尚未到位，預計暫停西維吉尼亞州大型資料中心工程。 美股遭賣壓、債市長天期殖利率走低，市場開始擔心景氣放緩與企業投資延後。",
+      "time": "2026-12-11T16:27:37+08:00"
+    },
+    {
+      "title": "AI若崩盤 美元恐比網路泡沫時期跌得更慘！德銀揭3大原因",
+      "link": "https://news.cnyes.com/news/id/6690175",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "德銀警告，若AI熱潮退燒，美元跌幅恐較2000年代網路泡沫破裂時更大、速度更快。 海外資金湧入美股與AI股帶動美元需求；但資金來源更不穩定，股市若轉弱恐更快波及美元。 Fed鷹派與高油價仍支撐美元，但利差優勢縮小，若油價下跌將加重美元下行壓力。",
+      "time": "2026-12-11T16:20:03+08:00"
+    },
+    {
+      "title": "MiniMax內部模型開啟小範圍內測採分級發布以利防護- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT1lQcE83VHpsd1gtVjRTZllzbGdNWUlxQXFFMndTcXdIb090TElOU3U0TzRhY25rUjNIVUhNZmFYZUY2cVhWa3ExTGg4SEg2NS04dktZVUlEem9sbTIwZGF5TjZpSkNnUkpnaW0xeGE3X3RXWmlkdTFCMzE2dXRNbklPUGRhQ1NkWEdEeE05cTF4dw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "MiniMax內部模型開啟小範圍內測採分級發布以利防護- 新聞 MoneyDJ",
+      "time": "2026-12-11T16:19:00+08:00"
+    },
+    {
+      "title": "達運光電看好非紅供應鏈帶旺台灣無人機產值 深化AIoT與軍民通用布局",
+      "link": "https://news.cnyes.com/news/id/6688140",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "達運光電受惠AIoT智慧安防與無人機應用雙引擎，對2026年第四季及未來營運審慎樂觀。 11月合併營收1.57億元，月增41.03%、年增225.74%；前11月營收15.88億元，年增43.73%。 攜手美商Markforged參加越南國防展，卡位東南亞軍民通用製造與國防後勤商機。",
+      "time": "2026-12-11T16:17:23+08:00"
+    },
+    {
+      "title": "外匯速報 - 歐元/美元(EURUSD) 大漲0.51%，報1.0816元",
+      "link": "https://news.cnyes.com/news/id/6690765",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "截至台北時間11日16:10，歐元/美元上漲0.0055點漲幅達0.51%，暫報1.0816點。歷史漲跌幅近 1 月：-3.60%近 1 週：-0.52%近 3 月：-7.30%近 6 月：-6.69%今年以來：-8.38%歐元/美元近90天正相關的前3貨幣對",
+      "time": "2026-12-11T16:10:20+08:00"
+    },
+    {
+      "title": "德州砸近5億美元掃進334根金條 財政主計長直言不信任美元",
+      "link": "https://news.cnyes.com/news/id/6690361",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "德州動用近5億美元公共資金買入334根金條，首次以州政府名義持有實體黃金。 資金來自275億美元「雨天基金」，此次金額不到2%，將存放在Leander金庫。 哈芬斯稱不信任美元、盼抗貨幣貶值；Fed升息下金價恐寫逾十年最差年度表現。",
+      "time": "2026-12-11T16:10:05+08:00"
+    },
+    {
+      "title": "台化、南亞攜手富邦斥資300億 合推AIDC建置估吸引上千億算力投資",
+      "link": "https://news.cnyes.com/news/id/6690738",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "台化與富邦金控子公司簽投資合作意向書，推動宜蘭龍德廠區80MW AIDC人工智慧運算中心。 本案基礎設施規模300億元，預期吸引上千億算力投資，台化、南亞分別投資富邦智能運算10%、4.5%。 台化稱將結合汽電共生與台電電網，預計2027年底供水供電，強化AI算力基礎建設。",
+      "time": "2026-12-11T16:09:43+08:00"
+    },
+    {
+      "title": "盤中速報 - UMA大漲10.89%，報0.22美元",
+      "link": "https://news.cnyes.com/news/id/6690762",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "UMA(UMA)在過去 24 小時內漲幅超過10.89%，最新價格0.22美元，總成交量達0.11億美元，總市值0.21億美元，目前市值排名第 141 名。近 1 日最高價：0.34美元，近 1 日最低價：0.2美元，流通供給量：91,913,900。歷史漲跌幅 近 1 週：+4.30%",
+      "time": "2026-12-11T16:05:23+08:00"
+    },
+    {
+      "title": "盤中速報 - 阿拉貢大漲9.71%，報0.1006美元",
+      "link": "https://news.cnyes.com/news/id/6690761",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "阿拉貢(ALGO)在過去 24 小時內漲幅超過9.71%，最新價格0.1006美元，總成交量達0.14億美元，總市值8.94億美元，目前市值排名第 27 名。近 1 日最高價：0.1038美元，近 1 日最低價：0.0912美元，流通供給量：8,887,146,769。Algorand由圖靈獎(Tu",
+      "time": "2026-12-11T16:05:22+08:00"
+    },
+    {
+      "title": "盤中速報 - NEAR大跌9.65%，報2.556美元",
+      "link": "https://news.cnyes.com/news/id/6690760",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "NEAR(NEAR)在過去 24 小時內跌幅超過9.65%，最新價格2.556美元，總成交量達0.46億美元，總市值33.13億美元，目前市值排名第 15 名。近 1 日最高價：2.836美元，近 1 日最低價：2.55美元，流通供給量：1,289,487,540。NEAR剛開始在2017年是個AI",
+      "time": "2026-12-11T16:05:22+08:00"
+    },
+    {
+      "title": "《強勢美股特報》PLAB等1檔 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVVFSMEZ6MnhGcy1JQXhOY2pjUnlhZXpSYUFRZWZWZG1qREdIb2RkWGMzbU9zd2VHVlpuQVpGcWNJU0hUQTM0WXUzTkszMGNhRUx1Q2dlZTlQalBPTHEtbnhubzAxSG9TbE5Ga3doZVJ4dVljOVBHRWlIYWlYdFpnRks1ZFJzdFdGSTRwNG1ueW5Gdw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《強勢美股特報》PLAB等1檔 MoneyDJ",
+      "time": "2026-12-11T16:03:00+08:00"
+    },
+    {
+      "title": "〈台北國際建材展〉環泥擴大產品陣容 新增代理AICA中空水泥板明年出貨",
+      "link": "https://news.cnyes.com/news/id/6690688",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "環泥(1103-TW)參展2026台北國際建築建材暨產品展，總經理侯智元表示，公司持續擴大建材產品組合，提供客戶一站式建材解決方案，其中，新增代理日本AICA TECH中空水泥板，預計明年開始出貨。 環泥本次展出混凝土、環球石膏板、UCC矽酸鈣板，以及日本Nichiha外裝板、軒天板與AICA T",
+      "time": "2026-12-11T15:57:22+08:00"
+    },
+    {
+      "title": "達運光電11月營收轉雙增；冀拓東南亞國防商機- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV252dmcxX2gwdHRaOFZ4SEthU2RNYXo3U1A1eFdMeXZhcXhPaGJTbEZKb2ctd25mMGxVUURFM3RPSVUxekJYb01VVzN6MVhmTFFBbmFVV3l0TDJEN1luR1NtOXJyc0dyd0dmU3RYczhVaW5DX0lwT1dCajNxa1BIQVZ4UHlrSTFnQm1tUkpDem1xUQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "達運光電11月營收轉雙增；冀拓東南亞國防商機- 新聞 MoneyDJ",
+      "time": "2026-12-11T15:50:00+08:00"
+    },
+    {
+      "title": "星宇明年機隊增至48架，擬再闢3至5條長程航線- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTViNkNmdHpRNG1Hb3VlWnFGMVAtUE12ZHZ0VU0xeUh5bVB3eDhIWlhYbThuTHA5VXFIWmEyYU84NllWMnZSNzBoVHpDSmw2ZmZiTjItcFVRTV93OXZEQ0cyeEdfNUZuY3pPbGZtVWttWnZ3UllWMExNUkdQQ2FabS14QlctYmZOa1ktNHNOTS1JUQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "星宇明年機隊增至48架，擬再闢3至5條長程航線- 新聞 MoneyDJ",
+      "time": "2026-12-11T15:22:00+08:00"
+    },
+    {
+      "title": "《跌勢美股特報》ENTG,CRBG,EQH,STRL等8檔 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaV9sVHdEVGluaWtQRXJGOGh3ZDhrVnRFbVJQNTFXZVhKell5MWJLTzRfeE5fMEpBbDA0WnhjVmtLSExzb1FPTGpISzRjcHJtcFVtbTBaVmZzUm1qUEdpNFhKNjhVWUJaZXNZMmlac0RFdHZhckdOX1pSRmZhdFkwUWtJWU5BcF9uWWwwY0lrNVhuUQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《跌勢美股特報》ENTG,CRBG,EQH,STRL等8檔 MoneyDJ",
+      "time": "2026-12-11T15:19:00+08:00"
+    },
+    {
+      "title": "公告本公司東證期貨2026年12月契約最後結算價",
+      "link": "https://www.taifex.com.tw/cht/5/futIndxFSP?commodityIds=21&start_year=2025&start_month=12&end_year=2026&end_month=12",
+      "source": "期交所·公告",
+      "category": "官方公告",
+      "summary": "公告本公司東證期貨2026年12月契約最後結算價",
+      "time": "2026-12-11T15:08:46+08:00"
+    },
+    {
+      "title": "Fed利率點陣圖「洩密」！2027年恐再升3碼 聯博與貝萊德點名2大債券抗震策略",
+      "link": "https://news.cnyes.com/news/id/6673180",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "Fed 12月升息1碼至4%至4.25%，點陣圖示明年可能再升息2至3碼，2027年仍有升息空間 聯博稱貨幣緊縮未結束，建議債券聚焦中短天期、嚴選信用以降利率風險 貝萊德看好投資等級債高票息與抗跌力，00985D、00991B可參與收益",
+      "time": "2026-12-11T14:39:48+08:00"
+    },
+    {
+      "title": "Anthropic上調自動化研究風險阿莫戴質疑黃仁勳- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVNOUUxOZ3psSHdyR3lzT255Q3FhUHdtTGpxaDJEOGdsQ2dhcXZBY1JMZV9aSFVmVmJqOWQzaGxLNW53R2ZiV09YMGkxeFNIeG50RnZ0anhCVkkzc19vNWM3Uml2TTZMWFZocnNUdDJCNkwzXzllcTd0a05kMEUzYjRPT043LU1fb29vdTV3bE1KQQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "Anthropic上調自動化研究風險阿莫戴質疑黃仁勳- 新聞 MoneyDJ",
+      "time": "2026-12-11T14:12:00+08:00"
+    },
+    {
+      "title": "大摩將阿里巴巴列為明年中國科技股首選- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0x5NmUtSGdhOEhxZFlRTUhJWlJoVGdLZk9XRzYyQ2dNWllLbmFjTGk3TkRfb0lRN1dzSDZzWk1VQ3V1SXBfTHRYWFc3MGdGTGJLUU1oNFdNRGpCeEhFdVpwZ0JqcHdhLXE0OTY2bVNDRm5CVVZTZ192NFdxY3d3UVBaZDJWdnBtYTd3Q0ZVUkNKdw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "大摩將阿里巴巴列為明年中國科技股首選- 新聞 MoneyDJ",
+      "time": "2026-12-11T13:52:00+08:00"
+    },
+    {
+      "title": "韓12月前十日出口再刷新高年增幅度放緩- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVDIxWmhNZzhrS05sUzJodjYzNC15MmtkS3RnY0VVbHZWVjNkTk45SS03cDZHSnhEeUwtcUpmT2oyaVVORmxBak1QekFUZEpfQjVmenFQZ0FWU19sb05MTVkxRzlTWnRwUEhlQmllNkVUVngzdGlYZGZSaXNubUlWbFZSU09OYkQxcG0tLWw0dW1tQQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "韓12月前十日出口再刷新高年增幅度放緩- 新聞 MoneyDJ",
+      "time": "2026-12-11T13:45:00+08:00"
+    },
+    {
+      "title": "公告本公司臺指選擇權週五到期契約(契約代號:202612F2)最後結算價",
+      "link": "https://www.taifex.com.tw/cht/5/optIndxFSP?commodityIds=2&start_year=2025&start_month=12&end_year=2026&end_month=12",
+      "source": "期交所·公告",
+      "category": "官方公告",
+      "summary": "公告本公司臺指選擇權週五到期契約(契約代號:202612F2)最後結算價",
+      "time": "2026-12-11T13:44:51+08:00"
+    },
+    {
+      "title": "《強勢美股特報》KRMN,WEN,CBRL,PRSU等8檔 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN2tFUlRtNl93TmlRWlVLdUxnazN3SDI3Wko4YzJSVlc0bS1yYThsS2VTOWdITTZZYk11N0JuZUtWZ0NEMkduZk5ucmMxS2tfT1Jfd3h2WGx5MkJkSUd6Wkp4V0R2U1Y4SzhtVU95SnY0WXF6ZWlNOFhlWGxIU0M3QmMxdGxVQVJmLW85SEUtdFliUQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《強勢美股特報》KRMN,WEN,CBRL,PRSU等8檔 MoneyDJ",
+      "time": "2026-12-11T13:27:00+08:00"
+    },
+    {
+      "title": "供應吃緊SSD價格連7季上漲、續創歷史新高- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXRMdkNGU2lFeXg2UjdsM3B6MGJqamdmcWw0QlpjWjNBaFJpMzFrbloyMFphU1ktdHd0dS1xTVpSQlFsYzREazR2OW12V2huYkprQWEycE1kWDVJQTZya3FnZlBpWHRIbzdIMnR0aWRnZGNUXzlOZnZXRjhnMzlvcTQ3b25JWHBlVnBIQW1URVZ3Zw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "供應吃緊SSD價格連7季上漲、續創歷史新高- 新聞 MoneyDJ",
+      "time": "2026-12-11T13:18:00+08:00"
+    },
+    {
+      "title": "國研院智慧創新算力中心動土打造南臺灣雙算力核心- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2NqTVR2MjFiVWt0cVNFek1CVGhkN2RkY25yWDFBM1BoNjV2U0otRTFXWUtBNTRyUGw2V21mSGY2UDJIODBLVEQtcmFua0wzZFBGeDgxbzZuT2R1TktMb0NVaGdGU3N2Sl94SnJ5c3hDeG5wa0FUclZCNWZjY3c0NVNndnVEMzJhOGYtTUhXNjlQdw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "國研院智慧創新算力中心動土打造南臺灣雙算力核心- 新聞 MoneyDJ",
+      "time": "2026-12-11T13:12:00+08:00"
+    },
+    {
+      "title": "《DJ在線》5廠務工程廠營收創高，2027接單續看成長- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQTlKUGd6Q3p5NUVlX1RXUmtDdWlvR2NEWjVJVmM1MWxzelJlZzczcHExUUFtbWIxdVJvZVVXN1J0TjVxZlFZQURjSlo0RGthMi1oUEtkbWhsUnN2QURRMkk1T0p0bmdDRW9fWXNOSlhyQ245MkloTHZYSXpNRHRXN2F3b3lMbFJOMlNteERYTkJUZw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《DJ在線》5廠務工程廠營收創高，2027接單續看成長- 新聞 MoneyDJ",
+      "time": "2026-12-11T13:12:00+08:00"
+    },
+    {
+      "title": "仁寶量子運算技術取得新進展 邁向真實量子電腦驗證",
+      "link": "https://news.cnyes.com/news/id/6684549",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "仁寶(2324-TW)宣布量子運算技術研發取得新進展，其自主開發CGA-QX量子應用平台，已從GPU加速模擬延伸至真實量子硬體執行。透過運用輝達(NVDA-US)NVIDIA CUDA-Q 軟體平台，以及經由 IQM Resonance 雲端服務存取 IQM 超導量子處理器，展現量子與傳統運算整合的",
+      "time": "2026-12-11T13:04:42+08:00"
+    },
+    {
+      "title": "大東電鎖定美國半導體及AIDC市場 拚明年海外營收比重達10%",
+      "link": "https://news.cnyes.com/news/id/6684548",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "亞利桑那州倉庫完工，Q4進貨，備戰明年美國半導體供應鏈與AIDC出貨 4項產品已通過UL、CE認證，另6項年底完成，海外營收目標明年升至10% 台電強韌電網標案累計16案、158.5億元，在手訂單百億以上；看好明年營收優於今年",
+      "time": "2026-12-11T12:49:10+08:00"
+    },
+    {
+      "title": "匯豐調查：逾8成台企預期未來成本將持續上升- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWxoUzg0QjB1S2FRLWRmb2NoWWlFUlNjSVJSV2plM0pVeEdjdGVMdTExMnpTcENoVTI3Wm9xNjQ1ZkJZS05CQ1VmWFVlNng5cE85eDhxeHhVTUdPbGZ4YzhOV1NSWTZZVWtoOVlnQUFsOWNudDBYUzdvQUxWcmVQTDZYVEtabmNsT1VvR184V01Ydw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "匯豐調查：逾8成台企預期未來成本將持續上升- 新聞 MoneyDJ",
+      "time": "2026-12-11T12:36:00+08:00"
+    },
+    {
+      "title": "〈焦點股〉凱撒衛11月營收達年月雙增 股價連2日逆勢上揚",
+      "link": "https://news.cnyes.com/news/id/6690397",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "玻陶股衛浴設備大廠凱撒衛(1817-TW)自結上(11)月受惠越南市場業績成長，單月營收2.66億元、月增16.55%、年增24.59%。今(11)日在大盤重挫超過2,000點下，凱撒衛仍逆勢開高走高，一度漲逾1.27%，股價連2日上揚，也站上40元大關。 凱撒衛11月營收已連續7個月達年增，今(",
+      "time": "2026-12-11T12:20:09+08:00"
+    },
+    {
+      "title": "美伊戰爭傷荷包Fed續升息可能雪上加霜- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3FLdllFM3NoZ09Jb3M3SFhOTjU5S1lnSXI2dW9ac1VwbWFQSXl1SzB6UmJhYktzd0FoaVZLQ2FOQzNaZjNNNnM3ejl5NlItSWdwRUZsNE9ialE1MFVoTThtc1NxcXg3T1JROEtDT0xQclllVGhsekhOYVpDT2NjNVc5RFBsQS16ejRuZnJfLXJNdw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "美伊戰爭傷荷包Fed續升息可能雪上加霜- 新聞 MoneyDJ",
+      "time": "2026-12-11T12:14:00+08:00"
+    },
+    {
+      "title": "新車買不起、老車修不起美民眾陷兩難- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnE5R0RLZl9fbVk2NkVvQVNDNnRUZEpuUnFhRFBHZXVmd2VHSktlUmtPc25OYlhaTG1teTNvZTJ3NkRlNEFqQWJCUmRNcjM4b2wyblU3Y1FQTVhFZWxqN2Y4eUpmT0VVdWRycFQxWV9rUUNCMFZVMEk0Mk9xdnI4UE5zQjdfYndhSDhjTHdXMG1ldw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "新車買不起、老車修不起美民眾陷兩難- 新聞 MoneyDJ",
+      "time": "2026-12-11T12:12:00+08:00"
+    },
+    {
+      "title": "Anthropic鉅額支出惹憂CEO：沒新模型也能應付- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGRfY2RzaUxza3h1MEx0MUtQRlZHQXhfWXg0NzZ2aks2Tl8yQlF4THlOOTljZURKbXQ5TTFYbDNDMXNVSjVTaXVtYUxFWWY5Z2dGM2dMQUdwZFlJS1dzT1Z3QVg4QW5YZjN0b2UyLVR1b1JGbm01ZWpoeVUzbXk0YnFiNHJjX2lNU0ZnOGlpN2hpdw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "Anthropic鉅額支出惹憂CEO：沒新模型也能應付- 新聞 MoneyDJ",
+      "time": "2026-12-11T12:03:00+08:00"
+    },
+    {
+      "title": "美氣象機構示警 超強聖嬰現象將延續至明年Q1 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHdHbGVLWlFKMHo5RVRpWlMxdU1MWFVqRmh5RUI0ZFQ1YTBadEhpU01aZ0U2ekNDVmlXS1JjUHo4QW9RVTlOckREdVczbkdQSUFsSW9DOWNkdmJrV0Rnb0gwNVR2TkFoNWdJLV9sZ3lvVFQzdVYtVzZ5R0pXbGtqdFZXX3lPTW43Sl8wWm5YZkV2Zw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "美氣象機構示警 超強聖嬰現象將延續至明年Q1 MoneyDJ",
+      "time": "2026-12-11T11:57:00+08:00"
+    },
+    {
+      "title": "傳DeepSeek明年2月申請科創板上市- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjRSOEJIN0dDRDFIQ2dxX2pFSkVuQW5ldzVERWFIMkM3NlFKN01OTEhKNEhkeTk0QlhPOFY0ZnoxNnZPMjFDVldJbkwtUm5ZWDk0TnNSaHdwclk5TGdLVkVIX09Ud2s3c21hZjJmYjBXdjdnV3VlaU8wdGRUQWx5Y0ZrZGFuVmFXU00weTIycm9zQQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "傳DeepSeek明年2月申請科創板上市- 新聞 MoneyDJ",
+      "time": "2026-12-11T11:52:00+08:00"
+    },
+    {
+      "title": "遭美司法部控告後邵樹偉現身公司法說會 Megaspeed聲明切割 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ0V5cWZUTmxOYl9PY2FvUHhMZE5fNjB4a0h5Rm52WUxIc28xcGQ1TUZlejJnU1NVbnRKWGxxelA5SHE3M2VXallycUxxYVFrTTl4ZWpZWl9vVWxKRGg3WmZhaUx2RTN5aFFiMTBpU3JpNUtHRWpTcnBJMEFNbU9YaXhHNF9UbUxDZ0ZnUFBReUhVT1lPZ1Y3WA?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "遭美司法部控告後邵樹偉現身公司法說會 Megaspeed聲明切割 DIGITIMES",
+      "time": "2026-12-11T11:41:00+08:00"
+    },
+    {
+      "title": "耶誕佳節難輕鬆近四成美民眾憂能源帳單破表- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS041d2FLc1lheDNWNmlKMnZ0aFBKN1JHaDQ4cFFnSmgtNGxnQ1V4Mm9DZEp2MEdMNEtuZFdpby1DSHFxTDlOQ0didS14WjNOWnFucGhBLXBSZkdjRmdmMThZZjVRWURUWmE5LV80TGV1cTdnME9HM3dZVGpWam5JdFpsTkFIRmRQTmJOckFEdmFWQQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "耶誕佳節難輕鬆近四成美民眾憂能源帳單破表- 新聞 MoneyDJ",
+      "time": "2026-12-11T11:39:00+08:00"
+    },
+    {
+      "title": "小米18正式發布 開售4小時銷量超越上代同期28小時 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2dmcXZnWXhVeFpsSjdNWFRCSmc1YTVtTldfRXBndXBZdlQyczVrUklzeEpvMDQ1ZUcwR1hOa0lzLU1xekVTQS12MklLZWpvVVNRNjQwbXlPLXlDTWEwc0JhaFdaX3JBanBocmkyS29FbjZ5N0tDM08yaVpibWVTTVNyTTBxY2ZGYTVfNTUyREQ5UQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "小米18正式發布 開售4小時銷量超越上代同期28小時 MoneyDJ",
+      "time": "2026-12-11T11:02:00+08:00"
+    },
+    {
+      "title": "公告修正「期貨商編製與申報永續報告書作業辦法」部份條文修正對照表如附件，並自即日起實施，請查照。",
+      "link": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=1&idx=17563",
+      "source": "期交所·公告",
+      "category": "官方公告",
+      "summary": "公告修正「期貨商編製與申報永續報告書作業辦法」部份條文修正對照表如附件，並自即日起實施，請查照。",
+      "time": "2026-12-11T10:29:29+08:00"
+    },
+    {
+      "title": "SpaceX完成上級飛船回收驗證 星艦重複使用成百萬Starmind衛星部署關鍵 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2kwU1RRMzFKQUlhdE9lMUNsbWs1T05MVUI2eDR6NERjdXA5ZTUyc1laSVZBcVpDZG95M2dLU1M4eGJ3UEt5WDUwVmxmZkp3bnNEZ3FjTmJJMl9ad2FpNFptTTNBUkpFTm1JUVV2ZUwwaDJwU2xpdjd6QVJLR0JLQzQ0cC12TkR0QjZZU29n?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "SpaceX完成上級飛船回收驗證 星艦重複使用成百萬Starmind衛星部署關鍵 DIGITIMES",
+      "time": "2026-12-11T10:17:56+08:00"
+    },
+    {
+      "title": "藏壽司純益腰斬、財測遠遜預期股價摔- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTU9uc3RaZXZrbDVvOUFnaURxUHJHenp1R21TRTNycWRMVTU4TWhUS1dnLVFRQ3FIb2QyV0FTdU13YWptU2JJTmFMeld1b3ByeFhMVFp6eFMwZ2VuTTdGZDRwanJTd2FKc3M4UUllc0pEcWJIVXFPd19INnRycDBrM0YwanJEb0luTEtKeE5HbmhtUQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "藏壽司純益腰斬、財測遠遜預期股價摔- 新聞 MoneyDJ",
+      "time": "2026-12-11T10:03:00+08:00"
+    },
+    {
+      "title": "公告修正「建立期貨商資通安全檢查機制」及「期貨商內部控制制度標準規範」、「內部稽核實施細則」及查核明細表等如附件，自公布日起實施，請查照。",
+      "link": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=1&idx=17562",
+      "source": "期交所·公告",
+      "category": "官方公告",
+      "summary": "公告修正「建立期貨商資通安全檢查機制」及「期貨商內部控制制度標準規範」、「內部稽核實施細則」及查核明細表等如附件，自公布日起實施，請查照。",
+      "time": "2026-12-11T09:59:42+08:00"
+    },
+    {
+      "title": "消費性記憶體年底調節來襲 訂單僅滿足6成、2027仍難見暴跌 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNURYRDFSMjB5Qlh1UXBMYm9RT2lWdi1rbFFHWURtWjFNR3lPTGk0c2gzUXdtMjVTb1FKLU5BbENQZHFJRmNxNlRGRGg5TlpvRW5ZN3hWTXQydkRDclNiamxid1MwNXBNZzgwWGVyNFZ4OHUzTXUxVGxaNFNQdnAwTTFiN3h1UHQ0ZThBOHpn?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "消費性記憶體年底調節來襲 訂單僅滿足6成、2027仍難見暴跌 DIGITIMES",
+      "time": "2026-12-11T07:11:21+08:00"
+    },
+    {
+      "title": "AI旺太陽誘電擬在馬國蓋MLCC新廠、提前2年投產- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZS1XY01sa3RPQkVaOUQwR0o1cm9manNLWkhaanhXSk5tQzB0b3BLOHM4V1VEY3JaUWxGOE83WTlqc2Q5X05FT2RzVUJvdlhHV3RldUJsMGVRWlFtT21wUVZuQlR0QzBHd0tlMmNRMFNzcldvLUhJeFZ4QVFmY0hqamFiUmdlZmlBQjE4U01HajNSdw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "AI旺太陽誘電擬在馬國蓋MLCC新廠、提前2年投產- 新聞 MoneyDJ",
+      "time": "2026-12-11T06:19:00+08:00"
+    },
+    {
+      "title": "AI加速器、伺服器CPU成用量怪獸 ABF載板缺貨延續至2029後 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHN2Y3h5eWZNMEZjWUpfdndBTmdGNzd3ZWhqTnA1aFJQQ0V5djdEeXZ3ZE1WRTNnYXFxTGdYMFljRGpMU3FqajQ3OGdpd0o0Y2xlOEVfVVVHMjVtWGVleDgzRlJsdDZHWUg5UlFEX21QeHAySzNXd1pfXzFudnhPbndoRDB2aDZMcV90QzlB?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "AI加速器、伺服器CPU成用量怪獸 ABF載板缺貨延續至2029後 DIGITIMES",
+      "time": "2026-12-11T02:58:00+08:00"
+    },
+    {
+      "title": "科技網- 觀點 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3hjdURhWmIxMHhYWFZEZmRXVlFXMXRnR2hhVlpMdFRKV3Z4SFVGdXNkeXpocUswVUpTSjFNekQ2endPREplTTk4N0FXYmp1bG0zRzFuYXVfN1NMd1cxNDlIMjhuWWM2eFcwZVdLTmFRYUxubGpNdE1lVDBRSTNBc0hrN3JDak1NSzFDZkVidlVYcE8tMmtYOGJyakpZcHR0?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "科技網- 觀點 DIGITIMES",
+      "time": "2026-12-11T02:54:46+08:00"
+    },
+    {
+      "title": "樂金Innotek越南海防廠傳裁員 官方：正檢討人力配置 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3pnNVNXdTdrdzFNVjl5NE8zQ3oxcWsyUUZWUzFURjltRmkyNWdfMy01a3N6czRxaGNodHhCQ2hjMDM1elBxdGpGWlF4amtjMjVPNjRQZzc3eUFmUGhDM2gzcW5KdmNKX3hocmRJMW1OT0QzZ3lZU2l3SVBsQm1pdkhwZUdFOW1uVmFhNnZB?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "樂金Innotek越南海防廠傳裁員 官方：正檢討人力配置 DIGITIMES",
+      "time": "2026-12-11T02:28:00+08:00"
+    },
+    {
+      "title": "美中角力延燒主權AI 馬來西亞傳將建2套系統 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2t5V1JuNFAzUnhha3U3V0prUHJHZ3dYWGs4UUhyWk1VVG5PRHBCVlhKSTZESkxaNldTRmU0VVpramx1bkxDNkpJTXdHbVNDc2VQbk14ZEdVdUo0aHpxR0lXS1Z6clhURm8xZWZxRDF2VUR5QW1PQmR3eGpIcHIxVGVrcmhaeHZ5dW5yNHpR?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "美中角力延燒主權AI 馬來西亞傳將建2套系統 DIGITIMES",
+      "time": "2026-12-11T00:47:37+08:00"
+    },
+    {
+      "title": "中國AI市場面臨token價格戰 美國晶片管制再添壓力 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR2h3WGhRWjNFYy02ZXVaVFk4NFpmTmVEQy15dktRaXpLSUVyc0FRcWRWbmFhQXpnZ2xzVlg0WW1PZENyOV9iWEVGemhsVURudTNUOUtjVmpDb2ZmUV9qU2s1ZXhoMzQ4VUpZWEhDRXg0SGx5SkRMc2RBb0FuMm53Ujc0NnlsSU1IS2ZtaWZB?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "中國AI市場面臨token價格戰 美國晶片管制再添壓力 DIGITIMES",
+      "time": "2026-12-11T00:45:49+08:00"
+    },
+    {
+      "title": "DIGITIMES Today：ABF載板缺貨延續至2029後 | 台系PMIC業者營收出現溫差| 華為AI生態鏈擴大滲透中國算力供應鏈 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnh1cWpxRkVCX01lRjdaUUNOY1lYVllEVm56bThVT0ZBVE5BdE9jaGNvTlZwSmhvc3Vja2F4SWgyOW5IYnF4ZnhUZTFONzdsekRPdTE1VDcwcG84dVgxeTR6bllhOTlVUmhXd1NrSFlFTktDS2ZjLXhucVBUVUFSUGctSU8yanJjN0RJWXhB?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "DIGITIMES Today：ABF載板缺貨延續至2029後 | 台系PMIC業者營收出現溫差| 華為AI生態鏈擴大滲透中國算力供應鏈 DIGITIMES",
+      "time": "2026-12-11T00:45:43+08:00"
+    },
+    {
+      "title": "（專訪）人形機器人2027年進入擴張期 RoboStrategy看好一年成長10倍 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXBrUGhKQVZ5MHBUeU4wdkw4RzVHb2tpTERTOTBaUGl3TmdqeTdHZ2J6dHBtMVk2dmUtbUNmUUNDdTFudGxhb1NDRklEc3NpN3VPd3NzVmpyeWdXWExnV1JfNGZFUDVQRy1fTUY0RjRsc29RWFZlWTYwcUxTVzZpeVB4MXpnNkxIS0tzWFhR?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "（專訪）人形機器人2027年進入擴張期 RoboStrategy看好一年成長10倍 DIGITIMES",
+      "time": "2026-12-11T00:44:19+08:00"
+    },
+    {
+      "title": "議題精選：無人機神祕新興市場現身 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN01USm83VldfSjVkXzNvdlJPUHpGN3Ridk9QTi1wa3hzZENaY0R6NG1aT0RiSkxIM3daMHB4R1VhTkJpbXdFeU9ZOFB4S0NpZkVuR2R5Q210bzNXZHBVUjcyNEs1Y2xKS0ZUVXpOQ2g4V0NJT1dCWXQ1OG9obmZwQTJyRkM4UQ?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：無人機神祕新興市場現身 DIGITIMES",
+      "time": "2026-12-11T00:39:41+08:00"
     },
     {
       "title": "日本實質薪資連10月成長 日圓貶值、物價回升埋隱憂 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5NEY2TXNlTlVNb0h5TWVWNVU0elhPSW9XVXN2UTZXM0hXTDI3ek5KWjF4eThqSDVVdDlIb2p0SHZiS3MwVDgyX0pRTTRPdHNrNTN4dVJhWnVvUmpxOHQ0QnRyRjJZMTNyYkFN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2JYYl9WU3RRYlFXRDY0TE1KekF4a0tyQkI3WW5JVEpTRWVaX0U4YW1ZVXhkM2RpMDBuT0o2TFhuYW16SGdnSUJBbXFOR1llNUFxd3gtY0ZFU0tTWTRrV3hlRzk5M3BzMnZfdGFVcGNSR3doTkwySUFuUnVITk5WWmNJZGpTWkZBV2ZJV0pn?oc=5",
       "source": "DigiTimes",
       "category": "媒體新聞",
       "summary": "日本實質薪資連10月成長 日圓貶值、物價回升埋隱憂 DIGITIMES",
       "time": "2026-12-10T20:00:00+08:00"
-    },
-    {
-      "title": "華南金前11月獲利首破300億年增23%創3大新高！EPS 2.14元",
-      "link": "https://news.cnyes.com/news/id/6689313",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "華南金11月稅後純益15.71億元，前11月稅後純益300.27億元，首破300億元、年增23%。 前11月EPS 2.14元、ROE 13.32%；累計獲利、EPS及ROE皆創同期新高。 銀行與非銀雙引擎帶動成長，華南銀、華南永昌證券及華南產險獲利同步攀升。",
-      "time": "2026-12-10T19:57:18+08:00"
-    },
-    {
-      "title": "系統電11月營收暴衝年增9成 首破5億元創新高",
-      "link": "https://news.cnyes.com/news/id/6689286",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "電系統電今(10)日公布2026年11月營收5.53億元，月增44.04%、年增91.99%，首度突破5億元，連續五個月改寫單月歷史新高；累計前11月營收37.22億元，年增20.92%，已超越2025年全年水準，全年營收可望再創歷史新高。 系統電表示，11月營收大幅成長主要受惠電池備援模組(BB",
-      "time": "2026-12-10T19:53:11+08:00"
-    },
-    {
-      "title": "營收速報 - 安普新(6743)11月營收8.33億元年增率高達97.01％",
-      "link": "https://news.cnyes.com/news/id/6689325",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "安普新(6743-TW)今天公告2026年11月營收為新台幣8.33億元，年增率97.01%，月增率5.01%。 今年1-11月累計營收為62.62億元，累計年增率23.13%。 最新價為32.25元，近5日股價上漲0.47%，相關其他電子下跌-7.96%，股價漲幅表現優於產業指數。近5",
-      "time": "2026-12-10T19:52:39+08:00"
-    },
-    {
-      "title": "營收速報 - 高端疫苗(6547)11月營收1.02億元年增率高達191.45％",
-      "link": "https://news.cnyes.com/news/id/6689324",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "高端疫苗(6547-TW)今天公告2026年11月營收為新台幣1.02億元，年增率191.45%，月增率1.58%。 今年1-11月累計營收為9.13億元，累計年增率60.03%。 最新價為42.75元，近5日股價上漲1.79%，相關生技醫療股價指數上漲2.86%，短期股價無明顯表現。近",
-      "time": "2026-12-10T19:52:37+08:00"
-    },
-    {
-      "title": "營收速報 - 聚和(6509)11月營收4.79億元年增率高達42.7％",
-      "link": "https://news.cnyes.com/news/id/6689323",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "聚和(6509-TW)今天公告2026年11月營收為新台幣4.79億元，年增率42.7%，月增率14.33%。 今年1-11月累計營收為49.92億元，累計年增率10.11%。 最新價為41.15元，近5日股價下跌-3.18%，相關化學股價指數下跌-5.4%，股價漲幅表現優於產業指數。近",
-      "time": "2026-12-10T19:52:36+08:00"
-    },
-    {
-      "title": "營收速報 - 康舒(6282)11月營收43.52億元年增率高達35.92％",
-      "link": "https://news.cnyes.com/news/id/6689322",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "康舒(6282-TW)今天公告2026年11月營收為新台幣43.52億元，年增率35.92%，月增率26.02%。 今年1-11月累計營收為367.07億元，累計年增率29.39%。 最新價為33.85元，近5日股價下跌-8.27%，相關零組件業下跌-13.67%，股價漲幅表現優於產業指",
-      "time": "2026-12-10T19:52:36+08:00"
-    },
-    {
-      "title": "營收速報 - 新鼎(5209)11月營收10.66億元年增率高達119.04％",
-      "link": "https://news.cnyes.com/news/id/6689321",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "新鼎(5209-TW)今天公告2026年11月營收為新台幣10.66億元，年增率119.04%，月增率-2.35%。 今年1-11月累計營收為59.35億元，累計年增率24.5%。 最新價為223元，近5日股價上漲4.94%，相關其他類指數上漲1.22%，股價漲幅表現優於產業指數。近5日",
-      "time": "2026-12-10T19:52:33+08:00"
-    },
-    {
-      "title": "營收速報 - 永彰(4523)11月營收1.52億元年增率高達325.79％",
-      "link": "https://news.cnyes.com/news/id/6689320",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "永彰(4523-TW)今天公告2026年11月營收為新台幣1.52億元，年增率325.79%，月增率127.78%。 今年1-11月累計營收為11.14億元，累計年增率108.86%。 最新價為20.4元，近5日股價上漲0.74%，相關電機機械股價指數下跌-1.06%，股價漲幅表現優於產",
-      "time": "2026-12-10T19:52:32+08:00"
-    },
-    {
-      "title": "營收速報 - 樂威科-KY(4154)11月營收452萬元年增率高達172.21％",
-      "link": "https://news.cnyes.com/news/id/6689319",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "樂威科-KY(4154-TW)今天公告2026年11月營收為新台幣452萬元，年增率172.21%，月增率2.52%。 今年1-11月累計營收為3,810萬元，累計年增率91.89%。 最新價為9.69元，近5日股價下跌-4.06%，相關其他類指數上漲1.22%，短期股價無明顯表現。近5",
-      "time": "2026-12-10T19:52:31+08:00"
-    },
-    {
-      "title": "營收速報 - 健和興(3003)11月營收6.00億元年增率高達72.06％",
-      "link": "https://news.cnyes.com/news/id/6689318",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "健和興(3003-TW)今天公告2026年11月營收為新台幣6.00億元，年增率72.06%，月增率4.61%。 今年1-11月累計營收為58.04億元，累計年增率46.89%。 最新價為46.95元，近5日股價上漲0.43%，相關零組件業下跌-13.67%，股價漲幅表現優於產業指數。近",
-      "time": "2026-12-10T19:52:29+08:00"
-    },
-    {
-      "title": "營收速報 - 漢唐(2404)11月營收90.96億元年增率高達30.04％",
-      "link": "https://news.cnyes.com/news/id/6689317",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "漢唐(2404-TW)今天公告2026年11月營收為新台幣90.96億元，年增率30.04%，月增率-6.96%。 今年1-11月累計營收為928.58億元，累計年增率57.93%。 最新價為966元，近5日股價下跌-4.36%，相關其他電子下跌-7.96%，股價漲幅表現優於產業指數。近",
-      "time": "2026-12-10T19:52:26+08:00"
-    },
-    {
-      "title": "營收速報 - 恩德(1528)11月營收3.14億元年增率高達56.48％",
-      "link": "https://news.cnyes.com/news/id/6689316",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "恩德(1528-TW)今天公告2026年11月營收為新台幣3.14億元，年增率56.48%，月增率0.03%。 今年1-11月累計營收為31.17億元，累計年增率20.23%。 最新價為20.85元，近5日股價下跌-6.71%，相關電機機械下跌-3.72%，短期股價無明顯表現。近5日籌碼",
-      "time": "2026-12-10T19:52:23+08:00"
-    },
-    {
-      "title": "營收速報 - 華城(1519)11月營收26.35億元年增率高達33.36％",
-      "link": "https://news.cnyes.com/news/id/6689315",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "華城(1519-TW)今天公告2026年11月營收為新台幣26.35億元，年增率33.36%，月增率39.52%。 今年1-11月累計營收為207.31億元，累計年增率0.96%。 最新價為494.5元，近5日股價下跌-11.7%，相關電機機械下跌-3.72%，短期股價無明顯表現。近5日",
-      "time": "2026-12-10T19:52:22+08:00"
-    },
-    {
-      "title": "信立11月營收連5個月改寫同期新高 受惠良好出貨動能年增達96.48%",
-      "link": "https://news.cnyes.com/news/id/6689312",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "信立11月營收1.43億元，月增4.44%、年增96.48%，連2月年增逾九成，並自今年7月起連5個月寫歷年同期新高。 1-11月合併營收11.97億元、年增29.71%，單月與累計營收同創歷年同期新高。 受惠高機能材料、運動用品出貨暢旺，明年續拚新品訂單。",
-      "time": "2026-12-10T19:51:11+08:00"
-    },
-    {
-      "title": "遭美控涉輝達晶片走私！利通董事長發聲 稱公司營運正常、自己仍在任",
-      "link": "https://news.cnyes.com/news/id/6689266",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "利通電子董事長邵樹偉遭美國檢方指控，涉嫌協助將搭載輝達先進AI晶片的伺服器違規轉運至中國。 美司法部12月8日追加起訴書將邵樹偉列為被告，案涉逾25億美元、由美超微生產的伺服器；利通電子與Megaspeed目前未被刑事起訴。 邵樹偉稱公司營運正常、依法經營，並可能採取法律行動。",
-      "time": "2026-12-10T19:50:03+08:00"
-    },
-    {
-      "title": "iQuote-MoneyDJ理財網 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDZLQmZLSUdQaWM0NW0zLVgzVm9qb0Y4YnczZVVodlIwbUk3cFdldjk2TU9uNlNYNGdNRTM5aFRqUXBwQTZRS3N2YkxIa3VRVEllNnVndDVCc3NFOWVLb2VlQ0NRSlEza3d1WEFNX0trR29BTTB3aHMzRUVfNzlmUUgwelY?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "iQuote-MoneyDJ理財網 MoneyDJ",
-      "time": "2026-12-10T19:44:11+08:00"
-    },
-    {
-      "title": "中國汽車年出口首破千萬大關 新能源車占比逾半",
-      "link": "https://news.cnyes.com/news/id/6688372",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "前11月中國汽車出口首破1,000萬輛，依中汽協與海關總署數據達1,030.3萬輛，年增62.4%。 新能源車出口517.4萬輛、年增1.2倍，占總出口50.2%，單月占比已連6月逾五成。 前11月汽車出口額年增52%至1,906億美元；國內乘用車零售年減22.4%，出口成長與內需對比鮮明。",
-      "time": "2026-12-10T19:40:05+08:00"
-    },
-    {
-      "title": "中鋼11月營收創31個月新高 美國資料中心、基建需求強勁",
-      "link": "https://news.cnyes.com/news/id/6689273",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "中鋼11月營收320.63億元，創31個月新高，月增0.7%、年增26.9%；累計前11月營收3207.75億元，年增10%。中鋼表示，隨科技業擴廠及美國基礎建設、資料中心持續推進，相關用鋼需求可望維持穩健。 中鋼表示，11月集團出貨101.4萬噸，較原訂目標100萬噸多1.4萬噸。其中，中鋼出貨",
-      "time": "2026-12-10T19:35:57+08:00"
-    },
-    {
-      "title": "AI營收狂飆245%！博通上調2027財年指引至1250億美元 陳福陽：XPU正快速搶佔輝達GPU市佔",
-      "link": "https://news.cnyes.com/news/id/6688239",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "博通Q4營收354億、年增97%，全年營收1065億；AI半導體收入223億，年增245% 公司上調2027財年Q1營收至387億、AI收入260億，全年AI晶片收入預測調高至1250億 陳福陽稱客製化XPU需求強勁，2027財年將擴大出貨；惟供應緊張、毛利率承壓，股息增11%並回購最多2百億美元",
-      "time": "2026-12-10T19:30:04+08:00"
-    },
-    {
-      "title": "台灣大受惠精誠併表11月獲利28億元年增近1倍 EPS 0.9元登獲利王",
-      "link": "https://news.cnyes.com/news/id/6684349",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "電信三雄今(10)日公告最新營收與獲利，台灣大(3045-TW)11月5日正式將精誠資訊(6214-TW)納入合併報表，帶動11月營收與獲利成長，其中，11月稅後純益達28.2億元，年增近1倍，每股純益達0.9元，高於中華電信(2412-TW)的0.4元，以及遠傳(4904-TW)的0.34元。&n",
-      "time": "2026-12-10T19:29:23+08:00"
-    },
-    {
-      "title": "MoneyDJ新聞 2026-12-10 17:49:51 陳怡潔 發佈 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWwwVndkRkRuWWxUQkg0cXdqWklPcXRfNGNLcVAxdlkzUnVPT29kUDJWQXFZNUxodkRmX3pxQm4wZW1USUZBWFRCekpNTlJjcWlSV0ZWakZGZDE0MTVYNVlIMHU3UDA5VGg2NTRYUG5kNEVDU2VhM1VkUFRJS0dLdExJVF9QZ0tUZE5obnlyLUdBVVU?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "MoneyDJ新聞 2026-12-10 17:49:51 陳怡潔 發佈 MoneyDJ",
-      "time": "2026-12-10T19:23:51+08:00"
-    },
-    {
-      "title": "MoneyDJ新聞 2026-12-10 18:54:07 陳怡潔 發佈 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2xMSGozb3Aza3B5d2NwMEdfc3dSTF9MZGNHNFJyLTJQdldNSlpkOVVIUThVUDgtRjZJRHNtUHZPUVl0aXZuQzFJS3d5N1QzLUJ3NkhOQXJ6c1dua01XTzlvdkItbFRmVV9GQnY5Z0VGbmVRcE5IZ2xlaWRGWHl0NHJEazdfV2pBMS1jMVhkUjZnc0U?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "MoneyDJ新聞 2026-12-10 18:54:07 陳怡潔 發佈 MoneyDJ",
-      "time": "2026-12-10T19:23:35+08:00"
-    },
-    {
-      "title": "中鋼構訂單能見度達明年Q4 科技廠房擴建需求未來2-3年不停歇",
-      "link": "https://news.cnyes.com/news/id/6689224",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "鋼構廠中鋼構(2013-TW)受惠AI、半導體產業擴建需求，以及物流業與都會大型開發案帶動，目前在手工程訂單近29萬噸，能見度已達2027年第四季。董事長陳瑞騰表示，儘管房市受到政策及經濟環境影響而趨緩，但未來2-3年科技廠房擴建需求持穩，公司也將積極爭取優質訂單。 中鋼構總經理黃源章指出，公司目",
-      "time": "2026-12-10T19:21:20+08:00"
-    },
-    {
-      "title": "台塑：為擴展業務需求向台朔重工購置設備 預計斥資3.57億元",
-      "link": "https://news.cnyes.com/news/id/6687370",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "塑化廠台塑(1301-TW)今(10)日下午舉行重訊記者會，台塑表示，台塑為了擴展業務需求，向關係人台朔重工股份有限公司，購置一批生產設備，總價約為3.57億元，主要包括麥寮廠區MMA廠興建工程等相關設備，此次購置金額億元已達2.42億元，經過審議委員會、董事會通過，剩餘約1.15億元將在明(202",
-      "time": "2026-12-10T19:18:14+08:00"
-    },
-    {
-      "title": "亞馬遜再戰隨身裝置！Alexa 明年走出家門 智慧眼鏡也有戲",
-      "link": "https://news.cnyes.com/news/id/6689201",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "亞馬遜計劃自2027年起推多款行動AI裝置，讓Alexa從居家語音助理升級為隨身AI代理。 Panos Panay稱將探索口袋型裝置，未證實手機但暗示智慧眼鏡；2027至2029年Alexa將更主動。 Alexa+帶動對話量增2至3倍、購物量增3倍；但記憶體短缺推升成本，亞馬遜已重設計部分產品。",
-      "time": "2026-12-10T19:12:35+08:00"
-    },
-    {
-      "title": "輝達財報11大未爆彈驚見台灣！經部急回應：擴大管制先進晶片",
-      "link": "https://news.cnyes.com/news/id/6675581",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "輝達延遲交第三季財報，首度示警台灣部分出貨恐違反出口規定並面臨重大罰款。 經濟部表示正聯繫輝達釐清，台美已建出口管制合作機制，數起疑似違規轉運案已進入司法調查。 經濟部研議擴大先進晶片及伺服器出口管制，並要求業者加強盡職調查與合規管理。",
-      "time": "2026-12-10T19:01:32+08:00"
-    },
-    {
-      "title": "AI與晶片需求推動 日本大型製造業景氣連兩季樂觀",
-      "link": "https://news.cnyes.com/news/id/6688402",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "日本2026年第4季大型企業BSI為+5.3，連2季正值，AI與資料中心半導體需求帶動信心回升。 大型製造業BSI+7.5、非製造業+4.3；生產用機械、電氣機械與餐飲住宿成長。 中小企業BSI仍為-3.9，連51季負值；BoJ上修2026財年GDP至0.7%、2027財年通膨至2.6%。",
-      "time": "2026-12-10T19:00:06+08:00"
-    },
-    {
-      "title": "營收速報 - 仁大資訊(7767)11月營收5.18億元年增率高達145.64％",
-      "link": "https://news.cnyes.com/news/id/6688919",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "仁大資訊(7767-TW)今天公告2026年11月營收為新台幣5.18億元，年增率145.64%，月增率134.64%。 今年1-11月累計營收為32.43億元，累計年增率51.73%。 最新價為69元，近5日股價上漲1.47%，相關資訊服務類指數上漲2.14%，短期股價無明顯表現。近5",
-      "time": "2026-12-10T18:51:57+08:00"
-    },
-    {
-      "title": "營收速報 - 惠特(6706)11月營收1.04億元年增率高達156.76％",
-      "link": "https://news.cnyes.com/news/id/6688916",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "惠特(6706-TW)今天公告2026年11月營收為新台幣1.04億元，年增率156.76%，月增率10.55%。 今年1-11月累計營收為7.68億元，累計年增率-10.29%。 最新價為101元，近5日股價下跌-5.61%，相關光 電 業下跌-7.94%，股價漲幅表現優於產業指數。近",
-      "time": "2026-12-10T18:51:51+08:00"
-    },
-    {
-      "title": "營收速報 - 矽科宏晟(6725)11月營收6.28億元年增率高達123.99％",
-      "link": "https://news.cnyes.com/news/id/6688917",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "矽科宏晟(6725-TW)今天公告2026年11月營收為新台幣6.28億元，年增率123.99%，月增率-5.68%。 今年1-11月累計營收為41.80億元，累計年增率20.93%。 最新價為178元，近5日股價下跌-4.3%，相關其他電子類指數下跌-2.4%，短期股價無明顯表現。近5",
-      "time": "2026-12-10T18:51:51+08:00"
-    },
-    {
-      "title": "營收速報 - 益得(6461)11月營收285萬元年增率高達434.9％",
-      "link": "https://news.cnyes.com/news/id/6688914",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "益得(6461-TW)今天公告2026年11月營收為新台幣285萬元，年增率434.9%，月增率71175%。 今年1-11月累計營收為5,237萬元，累計年增率-50.02%。 最新價為26.95元，近5日股價上漲3.26%，相關生技醫療股價指數上漲2.86%，短期股價無明顯表現。近5",
-      "time": "2026-12-10T18:51:48+08:00"
-    },
-    {
-      "title": "營收速報 - 易發(6425)11月營收7.85億元年增率高達423.7％",
-      "link": "https://news.cnyes.com/news/id/6688913",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "易發(6425-TW)今天公告2026年11月營收為新台幣7.85億元，年增率423.7%，月增率67.34%。 今年1-11月累計營收為27.20億元，累計年增率124.52%。 最新價為68.4元，近5日股價下跌-8.31%，相關電機機械股價指數下跌-1.06%，短期股價無明顯表現。",
-      "time": "2026-12-10T18:51:47+08:00"
-    },
-    {
-      "title": "營收速報 - 京晨科(6419)11月營收1.29億元年增率高達143.75％",
-      "link": "https://news.cnyes.com/news/id/6688912",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "京晨科(6419-TW)今天公告2026年11月營收為新台幣1.29億元，年增率143.75%，月增率-18.98%。 今年1-11月累計營收為14.55億元，累計年增率227.43%。 最新價為108元，近5日股價下跌-8.86%，相關光電類指數上漲0.37%，短期股價無明顯表現。近5",
-      "time": "2026-12-10T18:51:47+08:00"
-    },
-    {
-      "title": "營收速報 - 立端(6245)11月營收8.62億元年增率高達67.42％",
-      "link": "https://news.cnyes.com/news/id/6688911",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "立端(6245-TW)今天公告2026年11月營收為新台幣8.62億元，年增率67.42%，月增率-3.73%。 今年1-11月累計營收為78.82億元，累計年增率22.86%。 最新價為118.5元，近5日股價上漲33.75%，相關通信網路類指數下跌-5.98%，股價漲幅表現優於產業指",
-      "time": "2026-12-10T18:51:46+08:00"
-    },
-    {
-      "title": "營收速報 - 晉泰(6221)11月營收9.19億元年增率高達182.74％",
-      "link": "https://news.cnyes.com/news/id/6688910",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "晉泰(6221-TW)今天公告2026年11月營收為新台幣9.19億元，年增率182.74%，月增率70.48%。 今年1-11月累計營收為47.84億元，累計年增率-1.44%。 最新價為37.7元，近5日股價下跌-4.68%，相關資訊服務類指數上漲2.14%，短期股價無明顯表現。近5",
-      "time": "2026-12-10T18:51:45+08:00"
-    },
-    {
-      "title": "營收速報 - 富旺(6219)11月營收1.13億元年增率高達205.7％",
-      "link": "https://news.cnyes.com/news/id/6688909",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "富旺(6219-TW)今天公告2026年11月營收為新台幣1.13億元，年增率205.7%，月增率-59.75%。 今年1-11月累計營收為29.47億元，累計年增率6460.13%。 最新價為8.99元，近5日股價下跌-1.32%，相關建材營造股價指數上漲3.21%，短期股價無明顯表現",
-      "time": "2026-12-10T18:51:45+08:00"
-    },
-    {
-      "title": "營收速報 - 凱崴(5498)11月營收2.44億元年增率高達80.03％",
-      "link": "https://news.cnyes.com/news/id/6688907",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "凱崴(5498-TW)今天公告2026年11月營收為新台幣2.44億元，年增率80.03%，月增率0.64%。 今年1-11月累計營收為22.08億元，累計年增率75.1%。 最新價為40.5元，近5日股價下跌-9.29%，相關電子零組件類指數下跌-12.87%，股價漲幅表現優於產業指數",
-      "time": "2026-12-10T18:51:43+08:00"
-    },
-    {
-      "title": "營收速報 - 瀚宇博(5469)11月營收87.17億元年增率高達73.61％",
-      "link": "https://news.cnyes.com/news/id/6688906",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "瀚宇博(5469-TW)今天公告2026年11月營收為新台幣87.17億元，年增率73.61%，月增率3.98%。 今年1-11月累計營收為698.97億元，累計年增率34.57%。 最新價為72.2元，近5日股價下跌-0.96%，相關零組件業下跌-13.67%，股價漲幅表現優於產業指數",
-      "time": "2026-12-10T18:51:42+08:00"
-    },
-    {
-      "title": "營收速報 - 東友(5438)11月營收1.15億元年增率高達40.33％",
-      "link": "https://news.cnyes.com/news/id/6688905",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "東友(5438-TW)今天公告2026年11月營收為新台幣1.15億元，年增率40.33%，月增率37.84%。 今年1-11月累計營收為8.72億元，累計年增率-26.87%。 最新價為14.1元，近5日股價下跌-2.76%，相關電腦及週設類指數下跌-4.73%，股價漲幅表現優於產業指",
-      "time": "2026-12-10T18:51:41+08:00"
-    },
-    {
-      "title": "營收速報 - 東台(4526)11月營收5.51億元年增率高達113.54％",
-      "link": "https://news.cnyes.com/news/id/6688904",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "東台(4526-TW)今天公告2026年11月營收為新台幣5.51億元，年增率113.54%，月增率12.85%。 今年1-11月累計營收為54.60億元，累計年增率13.85%。 最新價為37.9元，近5日股價下跌-13.47%，相關電機機械下跌-3.72%，短期股價無明顯表現。近5日",
-      "time": "2026-12-10T18:51:38+08:00"
-    },
-    {
-      "title": "營收速報 - 郡都開發(4402)11月營收600萬元年增率高達329.44％",
-      "link": "https://news.cnyes.com/news/id/6688903",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "郡都開發(4402-TW)今天公告2026年11月營收為新台幣600萬元，年增率329.44%，月增率433.36%。 今年1-11月累計營收為3,672萬元，累計年增率70.79%。 最新價為10.5元，近5日股價下跌-4.11%，相關紡織纖維股價指數下跌-0.01%，短期股價無明顯表",
-      "time": "2026-12-10T18:51:37+08:00"
-    },
-    {
-      "title": "營收速報 - 永笙-KY(4178)11月營收5,052萬元年增率高達65.49％",
-      "link": "https://news.cnyes.com/news/id/6688901",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "永笙-KY(4178-TW)今天公告2026年11月營收為新台幣5,052萬元，年增率65.49%，月增率52.88%。 今年1-11月累計營收為3.63億元，累計年增率9.64%。 最新價為12.55元，近5日股價上漲0.4%，相關生技醫療上漲4.69%，短期股價無明顯表現。近5日籌碼",
-      "time": "2026-12-10T18:51:36+08:00"
-    },
-    {
-      "title": "營收速報 - 大聯大(3702)11月營收1,470.39億元年增率高達86.97％",
-      "link": "https://news.cnyes.com/news/id/6688900",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "大聯大(3702-TW)今天公告2026年11月營收為新台幣1,470.39億元，年增率86.97%，月增率-1.51%。 今年1-11月累計營收為1.58兆元，累計年增率74.33%。 最新價為81.2元，近5日股價下跌-0.61%，相關電子通路下跌-2.98%，股價漲幅表現優於產業指",
-      "time": "2026-12-10T18:51:35+08:00"
-    },
-    {
-      "title": "營收速報 - 進泰電子(3465)11月營收2.27億元年增率高達136.14％",
-      "link": "https://news.cnyes.com/news/id/6688898",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "進泰電子(3465-TW)今天公告2026年11月營收為新台幣2.27億元，年增率136.14%，月增率25.17%。 今年1-11月累計營收為18.82億元，累計年增率20.86%。 最新價為23.55元，近5日股價上漲4.9%，相關其他電子類指數下跌-2.4%，股價漲幅表現優於產業指",
-      "time": "2026-12-10T18:51:33+08:00"
-    },
-    {
-      "title": "營收速報 - 閎暉(3311)11月營收12.60億元年增率高達678.31％",
-      "link": "https://news.cnyes.com/news/id/6688897",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "閎暉(3311-TW)今天公告2026年11月營收為新台幣12.60億元，年增率678.31%，月增率-3.69%。 今年1-11月累計營收為56.22億元，累計年增率160.79%。 最新價為36.85元，近5日股價下跌-3.28%，相關通信網路上漲1.69%，短期股價無明顯表現。近5",
-      "time": "2026-12-10T18:51:31+08:00"
     },
     {
       "title": "議題精選：AI供應鏈法遵必修課 - DIGITIMES",
@@ -506,22 +858,6 @@
       "category": "媒體新聞",
       "summary": "議題精選：AI供應鏈法遵必修課 DIGITIMES",
       "time": "2026-12-10T18:48:13+08:00"
-    },
-    {
-      "title": "日月光投控：矽品精密工業1/19~2/10向辛耘取得營業用機器設備9批，計約12.7億元- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUxhcmEzMFVwR1VGZEZoaVlYUXh6SElESlo0eXgyVVFkMHczTnQ5dGd5MmhWbXdJRGVNT0ZtX0ZsUHpUZmNCbTJJdEl4bUxxRzNpbFVINjVGVkFyNk5EOE5TaXVpR1o3NWRpWGRRR0VtdmlRRllFcGRpSVU0UllRNnpwbklpaVNSOHM0NWNuWHJudw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "日月光投控：矽品精密工業1/19~2/10向辛耘取得營業用機器設備9批，計約12.7億元- 新聞 MoneyDJ",
-      "time": "2026-12-10T17:48:00+08:00"
-    },
-    {
-      "title": "虎門CPC單月接單超越2025全年 新產品線挹注成長 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmJfdlM1cXhBdTlpeGlNS1FRemVfQVFRUTNBLXA1MVFOUFM0SDFPSGM4NGZ4b1BtWDhkckN0SjhOSER2NFdQUVpSeENOaEZuQXVPYm9FSzMwYkIyelFyTTZGdnNQWldQdDZjdDlVdkp2a1U5eXJEWkNqMGhOTFlhckxia01qOGZTN3F2QnNn?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "虎門CPC單月接單超越2025全年 新產品線挹注成長 DIGITIMES",
-      "time": "2026-12-10T17:08:00+08:00"
     },
     {
       "title": "議題精選：中國AI「變形記」 - DIGITIMES",
@@ -540,12 +876,12 @@
       "time": "2026-12-10T16:53:38+08:00"
     },
     {
-      "title": "《美股主題週報》體驗式消費趨勢—DIS、RCL、HLT - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVB4aklUa3phOEhsSzE2SnM5cERTbVNVRVpGZ1h1a0tlRnFxcW83bHhoblZObHdmYnJkNF8xQXlQUG4ySW1ERnp1THZOckRtcS1SaGdteDNPYU1tUTA1X0gya0tSOVN0UDE4OFhjblI3d2VmQTU2U0kyVGl1cC1HbzdpbXNqQnpRRjdqcldERmluQQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "《美股主題週報》體驗式消費趨勢—DIS、RCL、HLT MoneyDJ",
-      "time": "2026-12-10T15:47:00+08:00"
+      "title": "3541 西柏｜公告本公司召開法人說明會之相關資訊",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：線上 4.法人說明會擇要訊息：說明本公司營運相關資訊 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項",
+      "time": "2026-12-10T15:57:27+08:00"
     },
     {
       "title": "聽新聞 - 科技網 - DIGITIMES",
@@ -556,20 +892,44 @@
       "time": "2026-12-10T15:23:31+08:00"
     },
     {
-      "title": "《美股主題週報》金融創新與消費趨勢—CHYM、FISV、HOOD - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2pEZ24tM0podG9VbWxxcDB6Q0d6Q05pMjg4T1dSdGxSam1aOHZZdjRqZzFZc2o2bzVoLWxYaEhqcEZ4MHpYRFVyMERNSUpwU2JSeVBSLWtSQVoxV05ra3pNWW9oQmg5UXhpVldHT0ZDRy11Wnh4TUJVWnB1MFBGZm1PLUlTdm1nN25RRW16T2Vxdw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "《美股主題週報》金融創新與消費趨勢—CHYM、FISV、HOOD MoneyDJ",
-      "time": "2026-12-10T15:14:00+08:00"
+      "title": "8923 時報｜本公司受邀參加富邦證券舉辦之法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/14 1.召開法人說明會之日期：115/12/14 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：台北市萬華區和平西路3段240號2樓 4.法人說明會擇要訊息：本公司受邀參加富邦證券舉辦之法人說明會 5.其他應敘明事項：無 完整財務業務資",
+      "time": "2026-12-10T15:22:40+08:00"
     },
     {
-      "title": "十銓前11月營收年增89%，年度首破300億元- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTNJMWtmZ2pPMUs5c3U4YmJiUGVFTHFTU0FQa09MR0pYenQyejR2ZTBZUXNSNG5ZUGVDWlcxOGxBYkxrYUdWMk5adlpZYVFzbmpwZ044QVBkX2x5R3hVN0RXbGRydEF4cXF1c3g2T3B3OWExQkl0U0lGLXVic3dCSnF0bWRTc0xudUlIM0wwYlc0Zw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "十銓前11月營收年增89%，年度首破300億元- 新聞 MoneyDJ",
-      "time": "2026-12-10T15:06:00+08:00"
+      "title": "6590 普鴻｜本公司有價證券近期於櫃買市場達公布注意交易資訊標準， 故公布相關財務業務資訊，以利投資人區別瞭解。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理。 3.公司每股面額(元):10元 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價淨值比",
+      "time": "2026-12-10T15:15:50+08:00"
+    },
+    {
+      "title": "8042 金山電｜本公司可轉換公司債金山電六(代號：80426)達公布注 意交易資訊標準，故公告相關訊息，以利投資人區別瞭解。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理。 3.公司每股面額(元):10 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價淨值比 ",
+      "time": "2026-12-10T15:10:56+08:00"
+    },
+    {
+      "title": "6245 立端｜本公司有價證券近期多次達公布注意交易資訊標準， 故公告相關訊息，以利投資人區別暸解。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理。 3.公司每股面額(元):新台幣10元 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價",
+      "time": "2026-12-10T15:07:39+08:00"
+    },
+    {
+      "title": "6865 偉康科技｜本公司有價證券近期多次達公布注意交易資訊標準，故公告 相關訊息，以利投資人區別暸解",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理。 3.公司每股面額(元):10元。 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價淨值",
+      "time": "2026-12-10T15:01:29+08:00"
     },
     {
       "title": "臺灣期貨交易所於115年12月11日調高立端期貨(ROF)保證金為現行所屬級距適用比例之1.5倍。",
@@ -588,92 +948,260 @@
       "time": "2026-12-10T14:57:37+08:00"
     },
     {
-      "title": "《美股法說》Broadcom營收創高，上調AI營收展望- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVgyWlh4UzhablRsRm9rUGFTOG55eVJOTXBBbDdXOGFHT2JOdmQyZkQ4YzlmWmlLUU1DVTRMbnVfLVdUQ3BmYmR3YktzeUdSaDFWYXk4TEdOcUR2b29TVXdjX3VmWk9qRGstUFYwRWhaRlNvbDI0NHJXZ1ozd2duT2VwWmZMRUNrbzRTVHRINGpFUQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "《美股法說》Broadcom營收創高，上調AI營收展望- 新聞 MoneyDJ",
-      "time": "2026-12-10T14:18:00+08:00"
+      "title": "5490 同亨｜本公司有價證券近期多次達公佈注意交易資訊標準， 故公告相關訊息，以利投資人區別暸解",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理。 3.公司每股面額(元):10 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價淨值比 ",
+      "time": "2026-12-10T14:54:55+08:00"
     },
     {
-      "title": "法預算僵局再掀債市賣壓法債殖利率走高- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVg0Tm84cVNNM19mcF81Q3ZwMXZ2dHJZd2FHbjByNkFUaGdENFVPWWdxM09hVmd1UUpOaTA3RWxONzBKaVp5Z2dQM19aalFFMmRxRXI5TDdKSVEzeUhCczFFNy1NVzNzQnFPdjdIUXBrQkd0NERkT1lDRDlQSFhYWlV1ZEJfUWdQTEZMNG5BUjRzZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "法預算僵局再掀債市賣壓法債殖利率走高- 新聞 MoneyDJ",
-      "time": "2026-12-10T13:59:00+08:00"
+      "title": "6953 家碩｜公告本公司董事會決議發行國內第一次無擔保轉換公司債案",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.董事會決議日期:115/12/10 2.名稱﹝XX公司第X次（有、無）擔保公司債﹞: 家碩科技股份有限公司國內第一次無擔保轉換公司債。 3.是否採總括申報發行公司債(是/否):否 4.發行總額:發行總面額新台幣肆億元整。 5.每張面額:新台幣10萬元整。 6.發行價格:暫定依票面金額之100%~101%發行。 7.",
+      "time": "2026-12-10T14:51:44+08:00"
     },
     {
-      "title": "SEALSQ攜手德儀攻後量子加密商機、盤後飆近18% - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2w2cThHamNXQkVWcWF6bFByTkdHSi02dEVzLWhxQWN0WlczNkZyYkRjSHFId05yZk56N2dhc0dkVGZJNDFlaHFhRm1NR3p2OWg4aEpIUUZfZnZFOG1xeVltWnhYMXFrMnB4SzJHdjNLeU5WWmtKM2FnSl9SNmNDam41LVJHYlEtSlBKdUVkZklhdw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "SEALSQ攜手德儀攻後量子加密商機、盤後飆近18% MoneyDJ",
-      "time": "2026-12-10T13:58:00+08:00"
+      "title": "6953 家碩｜公告本公司董事會決議辦理現金增資發行新股",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.董事會決議日期:115/12/10 2.增資資金來源:現金增資發行新股 3.是否採總括申報發行新股(是，請併敘明預定發行期間/否):否 4.全案發行總金額及股數(如屬盈餘或公積轉增資，發行股數則不含配發給員工部分): 發行總面額上限為新台幣30,000,000元，發行總股數上限為3,000,000股 5.採總括申報",
+      "time": "2026-12-10T14:50:16+08:00"
     },
     {
-      "title": "台積11月營收寫次高，10~11月達Q4財測中位數68% - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdkNSX0o3NTJvR0dwQ1k2Nm1WSjdCMzhKZjJaamRHSWFXaXI2QTktSzQwYUl5R1ZSNkNNcTR5bVBhNVJjUkljdXd3TVVZOVh5M2U2ZmM1bVpLOEMwZWdINk84cUgtak1KMDhWTDJKTzdTWUM4ZHBQRldOaGdLY3lBaTZtV0h6dFI4M2lVMnFkMFNSZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "台積11月營收寫次高，10~11月達Q4財測中位數68% MoneyDJ",
-      "time": "2026-12-10T13:53:00+08:00"
+      "title": "5871 中租-KY｜公告本公司115年11月自結合併損益",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:中租控股股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:公告本公司115年11月自結合併損益 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則",
+      "time": "2026-12-10T14:45:09+08:00"
     },
     {
-      "title": "寧德鈉電儲能系統批量下線首批產品邁入整站交付- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNlRaRnBKX2NySWdWVXpPSmlOQ3BLMExrVFlacldnWmpjQVhOUk9IY1k3enJVRnpfVzBPUkljZmVHWlN4OVotdnlRX2EyU0piamhvOXMybWROSXRSQTloZnh1LXd5d1F5NzdLNnpTb1A1ZndvYTYzY2R5MHRRbmxkTlNQRFQwMElWNElfRnA0Nk5SZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "寧德鈉電儲能系統批量下線首批產品邁入整站交付- 新聞 MoneyDJ",
-      "time": "2026-12-10T13:32:00+08:00"
+      "title": "5530 龍巖｜公告本公司115年11月合併營收情形",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:龍巖股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:公告本公司115年11月合併營收情形 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司， 本則重大訊息同時符合證券交易法施行細則第7",
+      "time": "2026-12-10T14:43:20+08:00"
     },
     {
-      "title": "調查：逾9成專家預期日銀12月升息- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclcyVk9nVllUa29nUFItSUZCbTBERy1mcEV5eWZZTDhoYlp0UkdTbGwzd2oxQTFXb0gtb1Y0MjN2STZHNHBDN3dLLXYtVkRPa191bTRTak83ZXZpd0tDNXFFVWtDTHRWSFM2QlkyZzcxbjVaMlpGaE9aeklKNVRpSFBDYlJ4czJyUFFYdGtFcVpJUQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "調查：逾9成專家預期日銀12月升息- 新聞 MoneyDJ",
-      "time": "2026-12-10T13:23:00+08:00"
+      "title": "2461 光群雷｜發佈本公司115年11月份業績資料",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:光群雷射科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:發佈本公司115年11月份業績資料 6.因應措施:不適用 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施",
+      "time": "2026-12-10T14:39:19+08:00"
     },
     {
-      "title": "存貨逆勢增，華邦電拚明年成長加速- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHI3eVk0dTZkWmJFWm9uOWM0X3BZN0wyQm9Qd3l3Q0ZVSk40bkJJcTI5V29mQVRneVdkcGFLWFJDVzRBaDMzRlFjbjJOOWRrTk1KVFNNRFl1LTRxTXBWWGZZZ1lMR0h2cVBER0dPWklBd3JoZG1EQUZ4MWpYZzA3M005RUVJWlc2aHpra3A2RzM5QQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "存貨逆勢增，華邦電拚明年成長加速- 新聞 MoneyDJ",
-      "time": "2026-12-10T13:17:00+08:00"
+      "title": "3689 湧德｜本公司代子公司東莞建冠塑膠電子有限公司公告資金貸與 達「資金貸與及背書保證處理準則」第二十二條第一項第 一款之規定。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公開發行公司及其子公司資金貸與他人之餘額達該公開發行公司最近期財務報表 淨值百分之二十以上者: (1)接受資金貸與之公司名稱:U.D.ELECTRONIC VIETNAM COMPANY (2)與資金貸與他人公司之關係: 湧德電子股份有限公司資金貸與湧德電子股份有限公司持股100",
+      "time": "2026-12-10T14:35:07+08:00"
     },
     {
-      "title": "量子理論21秒破私鑰？谷歌稱有挑戰幣圈鬆口氣- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeUFPcU9kbE9Rc2FnQ2dSLXJMdnBOd2ZwaXpMaXdVakVTNXplWjJnek5xbXZEV0NRcnZPajV1dTl6UTlNemRjT3JjcDJhQ0FLaWxGX1VCbVVIWkw2QmZMdVh3eWhJRzhFMDl3cHFWOTZ0aGRuMWFrRTJiclFmZzZQVnR1SjFnRjh4dkhFTHprSmg2dw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "量子理論21秒破私鑰？谷歌稱有挑戰幣圈鬆口氣- 新聞 MoneyDJ",
-      "time": "2026-12-10T13:15:00+08:00"
+      "title": "7710 東擎科技｜本公司將收買已發行之限制員工權利新股辦理註銷完成公告",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.主管機關核准減資日期:115/12/10 2.辦理資本變更登記完成日期:115/12/10 3.對財務報告之影響（含實收資本額與流通在外股數之差異與對每股淨值之影響）: (1)收買已發行之限制員工權利新股註銷減資前：本公司實收資本額為新台幣 700,195,800元，在外流通股數為70,019,580股，每股淨值為",
+      "time": "2026-12-10T14:33:49+08:00"
     },
     {
-      "title": "銳澤11月營收締新猷；深化氣體系統一條龍服務布局- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUc5bC1jNl9NbF9jWmhpeURUQ09OazBQRUgxdjBKamhMTWVfM1d1NTMza0gxNnE5VDNPY0J0SFQtaHF4RzRUdmlfMndtVkF1MkZTWUpQNzN6UDdQMFFjMVdFdDdUMDVDZDVaMzlKUTdFV3BoUk1YRGRtU1Q5XzJCT0ZucjVIcHEwRWFQMGppelUxdw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "銳澤11月營收締新猷；深化氣體系統一條龍服務布局- 新聞 MoneyDJ",
-      "time": "2026-12-10T12:51:00+08:00"
+      "title": "2302 麗正｜本公司115年12月11日受邀參加國票證券舉辦之法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：國票綜合證券股份有限公司 (台北市松山區南京東路五段188號15樓會議室) 4.法人說明會擇要訊息：本公司受邀參加國票證券舉辦之法人說明會，",
+      "time": "2026-12-10T14:33:11+08:00"
     },
     {
-      "title": "陸商業航天獨角獸企業銀河航天完成IPO輔導 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQajBhdVdzczFGdXFqWHNfU3FTMEJlTDl0VGFiMzBNTUFJdEtJMVEzZ1dtQ05UbEFTbGNNbTBsWEJoMWFla09nMHZZc0F1WGk2TjJJeFhpRFBuLUY2Q0pBcVFHR2hWTGMtcDZieDNLMFMzbUwzZGkwbWVsN1kyRW03OFpsbTJYa1FhVkEtbzlfcE40Zw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "陸商業航天獨角獸企業銀河航天完成IPO輔導 MoneyDJ",
-      "time": "2026-12-10T12:44:00+08:00"
+      "title": "1742 台蠟｜公告本公司內部稽核主管異動",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.人員變動別（請輸入發言人、代理發言人、重要營運主管 (如:執行長、營運長、行銷長及策略長等)、財務主管、會計 主管、公司治理主管、資訊安全長、研發主管、內部稽核主管或訴訟及非 訟代理人）:內部稽核主管 2.發生變動日期:115/12/10 3.舊任者姓名、級職及簡歷:連芳儀/本公司稽核主管 4.新任者姓名、級職及簡",
+      "time": "2026-12-10T14:32:57+08:00"
     },
     {
-      "title": "歐洲央行料下週升息一碼明年首季可能續升- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVy1FeTNsa2ZMalNHTnloV0s4NWZDcFkwMDZ1dW9sc3BrWTlxNGJZMDNJQkhvVjUwTkYyUTh1RGU4STVOQTNYLTlZV1hHTlVrNkdQb0dSaUR2WVMzczJ4ZHFnMV91cWZXWW12WmgzOHpqamgyVVJSdENpS3N0aGYzdDhuVGFPME5QVW5wYjZZR0ZXZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "歐洲央行料下週升息一碼明年首季可能續升- 新聞 MoneyDJ",
-      "time": "2026-12-10T12:35:00+08:00"
+      "title": "3564 其陽｜公告本公司召開線上法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/18 1.召開法人說明會之日期：115/12/18 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：線上法⼈說明會 4.法人說明會擇要訊息：說明本公司115年第三季之財務營運概況 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之",
+      "time": "2026-12-10T14:23:38+08:00"
+    },
+    {
+      "title": "9955 佳龍｜公告本公司將於115年12月15日召開法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/15 1.召開法人說明會之日期：115/12/15 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：桃園市觀音區大潭里環科路323號 4.法人說明會擇要訊息：本公司營運及財務概況相關資訊 5.其他應敘明事項：實體法說會報名網址:https:",
+      "time": "2026-12-10T14:21:44+08:00"
+    },
+    {
+      "title": "6874 倍力｜公告本公司受邀參加富邦證券舉辦之法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：台北市大安區仁愛路四段169號15樓(富邦金融中心) 4.法人說明會擇要訊息：本公司受邀參加富邦證券舉辦之法人說明會 5.其他應敘明事項：無",
+      "time": "2026-12-10T14:21:26+08:00"
+    },
+    {
+      "title": "1809 中釉｜本公司受邀參加福邦證券所舉辦之線上法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：本公司受邀參加福邦證券所舉辦之線上法人說明會，說明本公司公司簡介及營運報告。 5.其他應敘明事項：報名網",
+      "time": "2026-12-10T14:17:40+08:00"
+    },
+    {
+      "title": "1617 榮星｜更正本公司內部稽核主管任免案公告之其他應敘明事項",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.人員變動別（請輸入發言人、代理發言人、重要營運主管(如:執行長、營運長、 行銷長及策略長等)、財務主管、會計主管、公司治理主管、資訊安全長、研發主管、 內部稽核主管或訴訟及非訟代理人）:內部稽核主管 2.發生變動日期:115/12/09 3.舊任者姓名、級職及簡歷:陳如君經理/本公司稽核室經理 4.新任者姓名、級職",
+      "time": "2026-12-10T14:15:18+08:00"
+    },
+    {
+      "title": "7631 聚賢研發-創｜公告本公司115年度第2季現金股利配發基準日",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.董事會、股東會決議或公司決定日期:115/08/12 2.除權、息類別（請填入「除權」、「除息」或「除權息」）:除息 3.普通股發放股利種類及金額:新台幣40,284,000元，股東股利每股配發1.98655216元 4.除權（息）交易日:115/12/30 5.最後過戶日:115/12/31 6.停止過戶起始日期",
+      "time": "2026-12-10T14:13:55+08:00"
+    },
+    {
+      "title": "7631 聚賢研發-創｜公告本公司調整115年度第二季現金股利配息率",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.董事會或股東會決議日期:NA 2.原發放股利種類及金額: 普通股現金股利新台幣40,284,000元，每股配發新台幣2.00元。 3.變更後發放股利種類及金額: 普通股現金股利新台幣40,284,000元，每股配發約新台幣1.98655216元。 4.變更原因:因本公司112年度第一次員工認股權憑證第二次次行使認購",
+      "time": "2026-12-10T14:12:12+08:00"
+    },
+    {
+      "title": "4419 皇家美食｜依公開發行公司資金貸與及背書保證處理準則第二十五條 第一項第三款規定公告",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.被背書保證之: (1)公司名稱:台鋼漢堡王股份有限公司 (2)與提供背書保證公司之關係: 100%持股之子公司 (3)背書保證之限額(仟元):27,292 (4)原背書保證之餘額(仟元):20,000 (5)本次新增背書保證之金額(仟元):0 (6)迄事實發生日止背書保證餘額(仟",
+      "time": "2026-12-10T14:09:10+08:00"
+    },
+    {
+      "title": "2383 台光電｜代子公司台光電子材料(昆山)股份有限公司公告建廠工程案",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.契約種類:工程契約 2.事實發生日:115/12/10~115/12/10 3.董事會通過日期: 民國114年12月23日 4.其他核決日期: 不適用 5.契約相對人及其與公司之關係: 昆山英建機電工程有限公司 與公司關係：無 6.契約主要內容（含契約總金額、預計參與投入之金額及契約起迄日期） 、限制條款及其他重要",
+      "time": "2026-12-10T14:05:13+08:00"
+    },
+    {
+      "title": "2884 玉山金｜玉山金控受邀參加Citi舉辦Conference Call",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：15 時 00 分 3.召開法人說明會之地點：線上 4.法人說明會擇要訊息：2026年第3季財業務資訊 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說",
+      "time": "2026-12-10T14:04:40+08:00"
+    },
+    {
+      "title": "3085 新零售｜公告本公司及子公司向非金融機構借款合計餘額、占合併報表整體 融資金額比率，及前一個月合併報表之全體銀行融資額度與使用情 ",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:台鋼新零售股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:依證券櫃檯買賣中心證櫃監字第10802003652號來函辦理。公 告本公司及子公司向非金融機構借款合計餘額、占合併報表 整體融資金額比率，及前一個月合併報表之",
+      "time": "2026-12-10T14:00:33+08:00"
+    },
+    {
+      "title": "3296 勝德｜公告本公司受邀參加福邦證券所舉辦之法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/17 1.召開法人說明會之日期：115/12/17 2.召開法人說明會之時間：15 時 30 分 3.召開法人說明會之地點：福邦證券總公司(台北市忠孝西路一段6號7樓會議室) 4.法人說明會擇要訊息：(1)公司簡介(2)財務報告(3)營運展望(4)Q&A 5.其他",
+      "time": "2026-12-10T13:58:54+08:00"
+    },
+    {
+      "title": "2609 陽明｜本公司受邀參加由群益金鼎證券股份有限公司舉辦之線上法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：本公司受邀參加由群益金鼎證券股份有限公司舉辦之線上法人說明會，說明本公司之營運概況、財務及業務相關資訊。",
+      "time": "2026-12-10T13:53:23+08:00"
+    },
+    {
+      "title": "2330 台積電｜台積公司2026年11月營收報告",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:台灣積體電路製造股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:不適用 6.因應措施:不適用 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第9款所定對",
+      "time": "2026-12-10T13:53:15+08:00"
+    },
+    {
+      "title": "1325 恆大｜公告本公司召開法人說明會之相關資訊",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：台北巿信義區信義路五段7號1樓 (臺灣證券易交所資訊展示中心) 4.法人說明會擇要訊息：公司簡介及營運概況等說明 5.其他應敘明事項：無 完",
+      "time": "2026-12-10T13:48:26+08:00"
+    },
+    {
+      "title": "4303 信立｜更正115年11月資金貸與資訊揭露明細表",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:信立化學工業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:更正115年11月資金貸與資訊揭露明細表 6.更正資訊項目/報表名稱:資金貸與資訊揭露明細表 7.更正前金額/內容/頁次: 115年11月資金貸與申報資訊:",
+      "time": "2026-12-10T13:46:57+08:00"
+    },
+    {
+      "title": "1218 泰山｜本公司受邀參加元大證券舉辦之線上法人說明會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：16 時 00 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：本公司受邀參加元大證券舉辦之線上法人說明會。 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站",
+      "time": "2026-12-10T13:41:11+08:00"
+    },
+    {
+      "title": "2740 華軒｜公告更正本公司115年第三季合併財務報告iXBRL申報資訊之 被投資公司名稱、所在地區...等相關資訊",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:華軒地產股分有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:更正申報115年第三季合併財務報告iXBRL被投資公司資訊-附表二 被投資公司名稱、所在地區...等相關資訊 6.更正資訊項目/報表名稱:被投資公司名稱、所在地",
+      "time": "2026-12-10T13:36:12+08:00"
+    },
+    {
+      "title": "3062 建漢｜公告本公司受邀參加福邦證券所舉辦的法人說明會。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：福邦證券總公司14樓(台北市忠孝西路一段6號14樓) 4.法人說明會擇要訊息：本公司受邀參加福邦證券舉辦之法人說明會，向與會者說明本公司之營",
+      "time": "2026-12-10T13:33:55+08:00"
+    },
+    {
+      "title": "5398 慕康生醫｜本公司受邀參加中國信託綜合證券股份有限公司舉辦之線上法人說明會。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：11 時 00 分 3.召開法人說明會之地點：線上法人說明會 4.法人說明會擇要訊息：本公司受邀參加中國信託綜合證券股份有限公司舉辦之線上法人說明會。 5.其他應敘明事項：完整財務業務資",
+      "time": "2026-12-10T12:32:27+08:00"
+    },
+    {
+      "title": "5525 順天｜本公司受邀參加由群益金鼎證券所舉辦之線上法說會，報告本公司營運概況",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：本公司受邀參加由群益金鼎證券所舉辦之線上法說會，報告本公司營運概況 5.其他應敘明事項：無 完整財務業務",
+      "time": "2026-12-10T12:30:07+08:00"
+    },
+    {
+      "title": "2891 中信金｜澄清媒體報導",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:中國信託金融控股股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:風傳媒 6.報導內容:安泰銀約320億賣中信金 7.發生緣由:不適用 8.因應措施:有關外界傳聞，本公司不予評論。 9.其他應敘明事項:無",
+      "time": "2026-12-10T12:21:12+08:00"
     },
     {
       "title": "漢翔無人機拓展自有品牌 海外搶單三條件不可缺 - DIGITIMES",
@@ -684,6 +1212,22 @@
       "time": "2026-12-10T12:17:00+08:00"
     },
     {
+      "title": "2467 志聖｜澄清115年12月10日媒體報導",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:志聖工業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:工商時報 6.報導內容:(節錄) (1)法人指出，志聖經營管理階層表示，第四季在手訂單較2025年底成長2～2.5倍， 據此推估在手訂單金額約為100～11",
+      "time": "2026-12-10T12:05:41+08:00"
+    },
+    {
+      "title": "2006 東和鋼鐵｜澄清媒體報導-說明115.12.09 工商時報媒體報導",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:東和鋼鐵企業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:工商時報_即時115年12月09日 6.報導內容:法人估東鋼今年、明年EPS可望年年墊高，明年EPS達9元以上， 連兩年改寫歷史新高。 7.發生緣由:相",
+      "time": "2026-12-10T11:55:01+08:00"
+    },
+    {
       "title": "本公司交易人個人資料查詢系統、APP、電子報與本公司官網部分網頁因系統維護暫停服務，造成不便，尚祈見諒。",
       "link": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=1&idx=17559",
       "source": "期交所·公告",
@@ -692,20 +1236,20 @@
       "time": "2026-12-10T11:37:43+08:00"
     },
     {
-      "title": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFNyUjNXVUtjVDd6bGpsX1p6R1oxR1FxdC1EV3NUYkVGMGhWM2dLdkhFVXhaV1ZxdWh5cnozc081NENqMEszUVlmQVhtVWZuYjhWVm4wbnJQYnpKczVDLUdaSWJ3UGtyOTlucFdXNVVRVENqRndZdlZwMjBKX3F4MmlCOHl5Nm9LMWI4eFdvakVwUQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 MoneyDJ",
-      "time": "2026-12-10T11:19:00+08:00"
+      "title": "1736 喬山｜澄清115年12月10日媒體報導",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:喬山健康科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用。 5.傳播媒體名稱:經濟日報C04 6.報導內容: 有關報導本公司全年營收有望突破600億元大關、再創歷史新高 之相關報導 7.發生緣由: (1)該報導有關營收預估，係屬",
+      "time": "2026-12-10T11:04:10+08:00"
     },
     {
-      "title": "三星難擋記憶體漲勢 傳S27最低容量重返128GB - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXhJOGdzV3FEUEVQdGkzTl9JNUZfdTBtei03cTB5Ql9ZeWYtZ1JTckl0U3FXb2dWSGM4SGhKcmxFUVdYXzF5Wi1kbjhnX1lUbmpLZnVlLXhyMG1vaHBZY19GY2pVTXlpMWcxaVpQMER2RUJjTDA2M1dLQTljLVM1OXVFbjBUdXJSaDRCbHJwek80dw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "三星難擋記憶體漲勢 傳S27最低容量重返128GB MoneyDJ",
-      "time": "2026-12-10T11:13:00+08:00"
+      "title": "3023 信邦｜澄清媒體報導",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:信邦電子股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:澄清12/10工商時報 6.報導內容:…董事長王紹新表示…總經理梁偉銘強調…信邦預估…2027年雙位數成 長不是問題 7.發生緣由:應證交所要求澄清上述內容",
+      "time": "2026-12-10T10:59:42+08:00"
     },
     {
       "title": "台灣CCS面臨碳捕捉與運輸設施投資不足 CCS樞紐叢集有望成規模化發展關鍵 - DIGITIMES",
@@ -716,44 +1260,68 @@
       "time": "2026-12-10T10:56:42+08:00"
     },
     {
-      "title": "OpenAI加強防範暴力風險落實警告、停權措施- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHg2THZ3cEU5RWhkNnI2ZWNIOGxYQ29NcUhCak1Yc0ZhZXQ3TTVVV1VGbkw0cEhwaFJZWV9qN0UtYW5UNm00NktGSGZlV2lWbkdOVzRCSFlBX3dkYW1meDIzeXM2UzI4UkRNV0ZDSDdaSVJaX0RrUEtsb20wZlFpVVJVbWxWOGZIZG5YWlF0RzlqUQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "OpenAI加強防範暴力風險落實警告、停權措施- 新聞 MoneyDJ",
-      "time": "2026-12-10T10:41:00+08:00"
+      "title": "1220 台榮｜本公司召開115年度第二次法說會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/14 1.召開法人說明會之日期：115/12/14 2.召開法人說明會之時間：15 時 30 分 3.召開法人說明會之地點：台北市信義區信義路五段7號1樓證券交易所資訊展示中心。 4.法人說明會擇要訊息：簡報公司營運概況。 5.其他應敘明事項：無。 完整財務業務資",
+      "time": "2026-12-10T10:54:30+08:00"
     },
     {
-      "title": "《日股早盤》獲利了結、日經漲幅縮；商社揚- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0NpRkdHOHdGN2oxZFhJdXJxbmh0RmI1M2JIdDZTNEZFNERCUWdiVldoeXdTMTY0dzdVRGxFS3daMW53RWF1NGVfN0VHc3BUZ3FERGlHRU5PcF9vSF9rLVFVODB1djRHa0ZJUmV0MmEydmhFeHEzYThzcG85TU1KT3IydlpaeTdYdGxlOXdmVG1SZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "《日股早盤》獲利了結、日經漲幅縮；商社揚- 新聞 MoneyDJ",
-      "time": "2026-12-10T10:38:00+08:00"
+      "title": "3131 弘塑｜澄清媒體報導",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:弘塑科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:工商時報 第B01版 6.報導內容: 標題：先進封裝濕製程廠11月營收讚 弘塑、萬潤、辛耘均年增雙位數 內文：(節錄)弘塑董事長張鴻泰日前指出，依目前客戶需",
+      "time": "2026-12-10T10:08:30+08:00"
     },
     {
-      "title": "資安疑慮發酵+歐盟加強監管Azure微軟挫- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTltOEVCSWxKVGlHemJEWVZDbXFWTlhxVWI4ZWhoMW44U0tBU3h4cHQtZ04xMXRqSmVpUURFVm5HelE4a3Bzb3pZTFpJaElTcFlrY014QVRXblVEV3A1YW9FUEpVNU94SFBNMXZWVGtWSlp3Q3FfZGEtUl9aUHk1OTc4cWFYSFhPNTE0VmlsUUl4QQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "資安疑慮發酵+歐盟加強監管Azure微軟挫- 新聞 MoneyDJ",
-      "time": "2026-12-10T08:35:00+08:00"
+      "title": "2849 安泰銀｜澄清115年12月10日媒體報導",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:安泰商業銀行股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:風傳媒媒體報導 6.報導內容:併購相關報導 7.發生緣由:澄清媒體報導 8.因應措施:發布重大訊息說明 9.其他應敘明事項:本公司就上開媒體所稱併購事宜",
+      "time": "2026-12-10T08:57:52+08:00"
     },
     {
-      "title": "《貴金屬》COMEX黃金上漲0.1% ETF持倉減少- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONngybU42MXdUWm5aTTVyRndQMVo3ZGw2blNOYzh4SmFYWFlPYXloSUs1OEpnc1RkNElWNmdYMl9KT2Vtcnd0Y05uc2EydFFVa1NrQkFzXzNORkJia1BqUUEzejNZMlRPYXpqbXpxV0pZaU5ON1FVMml4OGtpem5TMFhWaDBkSWg4OWExb1dTOXJrUQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "《貴金屬》COMEX黃金上漲0.1% ETF持倉減少- 新聞 MoneyDJ",
-      "time": "2026-12-10T06:17:00+08:00"
+      "title": "6596 寬宏藝術｜公告本公司受邀參加福邦證券舉辦之法說會",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：台北市忠孝西路一段6號7樓 4.法人說明會擇要訊息：受邀參加福邦證券舉辦之法人說明會，就本公司已公開之財務業務資訊作說明。 5.其他應敘明事",
+      "time": "2026-12-10T08:50:49+08:00"
     },
     {
-      "title": "人工智慧於中醫診斷之創新應用 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeDRSQWdhLWRRMjlLSXFrR2F2RVpGeF9yOTdtMWNMS25Fa2k1ZGhlWkhUVWZhUFNhbDFqZlFHREJDZW5GT2c1LVNCcDRETE8zbmJnUmNWNEFxTGFjSEZlcjMtNmRETWFObEhwdlE4cUtfWF9pMGdFUEwtWFA4WXNfVUlWS1dmcFZxdzc1ZUhR?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "人工智慧於中醫診斷之創新應用 DIGITIMES",
-      "time": "2026-12-10T03:15:23+08:00"
+      "title": "8084 巨虹｜公告本公司115年11月之合併帳齡、收款及銷售情形",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/10 2.公司名稱:巨虹電子股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司及子公司 4.相互持股比例:巨虹分別持有巨虹科技(深圳)公司100%、 吉品海鮮公司85.26%、吉慶公司85.26%、幸運公司100%、宏康控股公司0.1%。 5.發生緣由:依櫃買中心證櫃監字第104",
+      "time": "2026-12-10T08:45:41+08:00"
+    },
+    {
+      "title": "3489 長耀地產｜公告本公司名稱由「森寶開發股份有限公司」更名為 「長耀地產投資股份有限公司」，公告期間： 115年11月4日至116年2",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日：民國115年11月03日 2.公司名稱：長耀地產投資股份有限公司(原名：森寶開發股份有限公司) 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司名稱變更核准日期/事實發生日：民國115年11月03日 (2)公司名稱變更核准文號：經授商字第1153015",
+      "time": "2026-12-10T07:00:03+08:00"
+    },
+    {
+      "title": "6474 維夫拉克控股｜公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股 股份有限公司」，公告期間：115年11月16日至116年2月",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日：民國115年11月11日 2.公司名稱：維夫拉克控股股份有限公司(原名：華豫寧股份有限公司) 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司名稱變更核准日期/事實發生日：民國115年11月11日 (2)公司名稱變更核准文號：經授商字第11530163",
+      "time": "2026-12-10T07:00:03+08:00"
+    },
+    {
+      "title": "6870 騰雲｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日：民國115年11月04日 2.公司名稱：騰雲科技服務股份有限公司 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司面額變更核准日期/事實發生日：民國115年11月04日 (2)公司面額變更核准文號：經授商字第證櫃監字第1150006650號號函 (3)",
+      "time": "2026-12-10T07:00:03+08:00"
     },
     {
       "title": "DIGITIMES Today：NB苦日子還沒到頭| 長鑫傳啟動HBM3E量產|台灣經濟成長率為何是南韓的3倍？ - DIGITIMES",
@@ -764,70 +1332,6 @@
       "time": "2026-12-10T03:02:21+08:00"
     },
     {
-      "title": "澳洲追查中資持股 北方礦產4名投資人遭提告 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVV92cHpyOHBJZUU2cEplVExWUG5STTJ3b09FdFlhSzJfdnFTdEhpdENVSFdyNHY5WTNfVFpwTjlYZ3FaN3NpTDJ6b05wNEd1dUZUeWdjMjlibmFKQXd0YXpVVEZpRmdQUXJTWmd4bUs5RlZhdEVTb1BYX0dfSWpBNmc5QzhSWkFnM3c4U2ln?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "澳洲追查中資持股 北方礦產4名投資人遭提告 DIGITIMES",
-      "time": "2026-12-10T02:58:00+08:00"
-    },
-    {
-      "title": "智慧眼鏡監管擴大 澳洲3州陸續祭出校園禁令 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHJLLVZ1MWt2d3ppVHFVSmlBcGZLVzNVTUhtNjA2aFZqaURpN3ctakV2bWJCa3QyTm4xckpsQUp4Qm1BR18yN21JdWtfaTltUXFXTVc3TVRpSHlZeGhkcE9xOXNUeGJ5LUlieHQtR1d4bTB3a3ZEb21DZlNFWUlyTWxjTnJWVXFmY1FoWFp3?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "智慧眼鏡監管擴大 澳洲3州陸續祭出校園禁令 DIGITIMES",
-      "time": "2026-12-10T02:54:00+08:00"
-    },
-    {
-      "title": "半導體出口同樣強勁 台灣經濟成長率為何是南韓的3倍？ - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmY3dzhOY3J2YjRNVWE4a2I0aDR2TllsMmhBbGN3TGl2Ti1Ma2VxOTN1bXdwZlBQU1dpMGlwYThGTDdBQ1NvWVJ2YW5YSjNrbWlkZnhNOEVtRU5xVGJYMFBJenM4bUFQU3Vkai03WndUaXFJcVdQM0tYQ0k2RWtEUUJyOEpQQTl3UlFDdnRB?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "半導體出口同樣強勁 台灣經濟成長率為何是南韓的3倍？ DIGITIMES",
-      "time": "2026-12-10T02:31:00+08:00"
-    },
-    {
-      "title": "AI資料中心搶食晶片產能 車廠砸重金鎖料防斷鏈 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMYVBWZnF5a0xWSmVTOFBmWjJfS2Z5a2RQRUJEbkR0VzRNdDdvZURoa2M5c0Z6bDk2X0pmWXlnM3BBMHZTRHk4akJYSmpwNGFzSkJ6YVJCam9NVHdZR0NnMUt6SXRKaThKd3dV?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "AI資料中心搶食晶片產能 車廠砸重金鎖料防斷鏈 DIGITIMES",
-      "time": "2026-12-10T02:29:00+08:00"
-    },
-    {
-      "title": "消費性記憶體年底調節來襲 訂單僅滿足6成、2027仍難見暴跌 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNURYRDFSMjB5Qlh1UXBMYm9RT2lWdi1rbFFHWURtWjFNR3lPTGk0c2gzUXdtMjVTb1FKLU5BbENQZHFJRmNxNlRGRGg5TlpvRW5ZN3hWTXQydkRDclNiamxid1MwNXBNZzgwWGVyNFZ4OHUzTXUxVGxaNFNQdnAwTTFiN3h1UHQ0ZThBOHpn?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "消費性記憶體年底調節來襲 訂單僅滿足6成、2027仍難見暴跌 DIGITIMES",
-      "time": "2026-12-10T02:12:00+08:00"
-    },
-    {
-      "title": "馬來西亞資料中心最高41%與中國業者有關 回流美國比例有限 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON25nVnN2VFJFS3FZNTZJcHNyS0NUaVVVVWlhRUhMbjRabFNnSjhENXMwT2JsUjVPNVhRWjE2aUhwdFVOZDNGYTVmWk41NlBvY3hvakozRDllemR6Tm55WUZZUjc0SUhyVnMzX08xaWJQTi1tdnBwU0Ixcll1SnpUd3QxNzBSNEhRSWVtTlR3?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "馬來西亞資料中心最高41%與中國業者有關 回流美國比例有限 DIGITIMES",
-      "time": "2026-12-10T02:07:00+08:00"
-    },
-    {
-      "title": "AI帶動PCB擴產潮 中國部分設備訂單能見度直達2027年底 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUZITVJ1eDNXcXU5aGlqSVZxYlBzU2NmcDhPTkdsY3l0UW1uNkRuUUk2LW5VRzFRM0xnT01sM1ctbzcweVBrbGtzaFQ0aGpBOGlhLW82cXdCWE9OcUVueFo5T2lGc2lpLUp0czczeXgyLWdlWUN4YnpKN2NqSUg1Qlg4S0loN1J0ZkFteXNR?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "AI帶動PCB擴產潮 中國部分設備訂單能見度直達2027年底 DIGITIMES",
-      "time": "2026-12-10T02:03:00+08:00"
-    },
-    {
-      "title": "科技網- 觀點 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQzNlRTV0bU5HMWl0d2ZTX1BJSmRmSkE1cGxXWS1ucG1mcWNILUpyeV9tWFlfTGxxOE45QjJNMWNhcl91MVBvb1hFZzFqOHJsVkJCQUYtRGZEUy1xSXB6cWplbmd0OXF2elVmMTRnNFgzSVVVVzNoNm0yTWZyUjVDR3hKVURIWDZqRkpKM1MyT1diODRXVHEtWTcxQjFxRzAt?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "科技網- 觀點 DIGITIMES",
-      "time": "2026-12-10T00:11:36+08:00"
-    },
-    {
       "title": "矽谷Humanoids Summit觀察：距離自主機器人進美國工廠還有多遠？ - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KQzdzTE5xa2hLVVpIMzNzYnVtZWtRRE9CV01NYy1aaGZMYzV5bFpBcVZ5VWUxcXA1UjNHTGQ1bTNwbXFlRkRBTkZHS0Z4R3NwRU5naHF2dWNMUjY3Ty12TGRCUQ?oc=5",
       "source": "DigiTimes",
@@ -836,532 +1340,12 @@
       "time": "2026-12-10T00:03:42+08:00"
     },
     {
-      "title": "議題精選：PQC弱點敲響資安警鐘 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEd4VFdCR3ZhNU4tc0tZc3lqWFk4bHFaMm9XRzdycXg3ZWtFZW5LQ2w4bWdGWE9BSGRtMDJPdWxRckFOQVZrZ29jalBUMnBnUkNOeld6ZWN6M2VERktNeUptbU54Q0dCS0NRQW1ZOHozOEVudUlPTjBqdkl3bXVvd0JjalRzaGEyTHdHbS13?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：PQC弱點敲響資安警鐘 DIGITIMES",
-      "time": "2026-12-09T21:02:59+08:00"
-    },
-    {
-      "title": "議題精選：Elon Musk AI帝國夢暫告吹 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSnZVaFVDaEs5TjBZbUZmY2JGdFhoSFl5cHVNS2dRMHJ0NlJqS3docHRscnRHYlJMcUpJYmtUQ3lrMm4zd1k1R25tOGU2c3Y2S2Z4ZDgxV0w4QWZDZFNTWXNyNVZxdV9pdWxQZ1VDRHZFbW1naXVkOF9VUVA0SFBoZDdYMA?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：Elon Musk AI帝國夢暫告吹 DIGITIMES",
-      "time": "2026-12-09T20:26:45+08:00"
-    },
-    {
-      "title": "臺灣期貨交易所於115年12月10日調高力旺期貨(PIF)及小型力旺期貨(RSF)保證金適用比例為現行所屬級距適用比例之1.5倍。",
-      "link": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/新聞稿_處置股票_2026.12.09.pdf",
-      "source": "期交所·新聞稿",
-      "category": "官方公告",
-      "summary": "臺灣期貨交易所於115年12月10日調高力旺期貨(PIF)及小型力旺期貨(RSF)保證金適用比例為現行所屬級距適用比例之1.5倍。",
-      "time": "2026-12-09T16:08:56+08:00"
-    },
-    {
-      "title": "公告調整本公司力旺期貨(PIF)及小型力旺期貨(RSF)保證金適用比例，請查照。",
-      "link": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=1&idx=17557",
-      "source": "期交所·公告",
-      "category": "官方公告",
-      "summary": "公告調整本公司力旺期貨(PIF)及小型力旺期貨(RSF)保證金適用比例，請查照。",
-      "time": "2026-12-09T16:07:02+08:00"
-    },
-    {
-      "title": "3171 炎洲流通｜代子公司包大師(上海)材料科技有限公司公告新增資金貸與金額 達新台幣一仟萬元以上且達本公司淨值2%以上",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.接受資金貸與之: (1)公司名稱:東莞市明穎新材料有限公司 (2)與資金貸與他人公司之關係: 關係企業 (3)資金貸與之限額(仟元):51,059 (4)原資金貸與之餘額(仟元):0 (5)本次新增資金貸與之金額(仟元):39,616 (6)是否為董事會授權董事長對同一貸與對象分",
-      "time": "2026-12-09T15:27:16+08:00"
-    },
-    {
-      "title": "3252 海灣｜(更正事實發生日)本公司接獲智慧財產及商業法院115年度 商暫字第20號、第21號民事裁定",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.法律事件之當事人: 聲請人：歐淑貞 相對人：海灣國際開發股份有限公司 2.法律事件之法院名稱或處分機關:智慧財產及商業法院 3.法律事件之相關文書案號:115年度商暫字第20、21號 4.事實發生日:115/11/23 5.發生原委(含爭訟標的): 一、聲請人於民國115年9月9日提出本件聲請，本院業於同年9月14",
-      "time": "2026-12-09T15:20:53+08:00"
-    },
-    {
-      "title": "天數智芯GPU直連NVMe SSD 省下HBM搬運與成本 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLW1DNG93V0twZElCVHVYZFNFR2FMMlFCbmZGQkc2Y3pacl94d1pPQnFJcld3MlVvRlVVc1h4MGR0b0VWVkgzS2R4SUV1NlFiTm9ZeTRfVl9FeXQ2UmRtVy1WOHlmNHRDYXpZYktDRk5kaXd2Z094LTRHSWZPZi1xaXhQNVRYeTBHc1FIRV9n?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "天數智芯GPU直連NVMe SSD 省下HBM搬運與成本 DIGITIMES",
-      "time": "2026-12-09T15:12:00+08:00"
-    },
-    {
-      "title": "3147 大綜｜補充說明本公司115年2月11日公告檢調單位至本公司台中 分公司搜索之相關後續事宜",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.發生緣由: 本公司於115年2月11日依第19款公告檢調單位至本公司台中分 公司進行搜索調查。本公司之子公司綜益資訊股份有限公司於 今日接獲臺灣高雄地方檢察署起訴書，本案業已偵查終結。 3.因應措施: 該子公司已委任律師依法處理後續司法程序，以維護公司權益 ；本公司及各子公司亦將",
-      "time": "2026-12-09T15:07:00+08:00"
-    },
-    {
-      "title": "3529 力旺｜本公司有價證券近期多次達公布注意交易資訊標準， 故公告相關訊息，以利投資人區別暸解",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理 3.公司每股面額(元):10 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價淨值比 、",
-      "time": "2026-12-09T15:06:27+08:00"
-    },
-    {
-      "title": "6690 安碁資訊｜本公司有價證券近期多次達公布注意交易資訊標準，故公告 相關訊息，以利投資人區別暸解",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日: 115/12/09 2.發生緣由: 依財團法人中華民國證券櫃檯買賣中心通知辦理。 3.公司每股面額(元): 新台幣10元。 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，",
-      "time": "2026-12-09T15:00:28+08:00"
-    },
-    {
-      "title": "6021 美好證｜公告本公司115年11月份合併自結損益",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:美好證券股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:無 5.發生緣由: 單月 累計 稅前淨利 -291,407仟元 1,970,316仟元 稅後淨利 -297,972仟元 1,895,730仟元 本期其他綜合損益 1,257,545仟",
-      "time": "2026-12-09T14:55:37+08:00"
-    },
-    {
-      "title": "5213 亞昕｜本公司董事會決議買回庫藏股",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.董事會決議日期:115/12/09 2.買回股份目的:維護公司信用及股東權益 3.買回股份種類:普通股 4.買回股份總金額上限(元):7,569,790,000 5.預定買回之期間:115/12/09~116/02/08 6.預定買回之數量(股):5,000,000 7.買回區間價格(元):15.00~28.00，",
-      "time": "2026-12-09T14:52:11+08:00"
-    },
-    {
-      "title": "2070 精湛｜公告董事會通過取得不動產",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 臺南市南區新義路18號（坐落於南區鹽埕段-2992地號土地， 面積約5,400平方公尺／約1,633.5坪） 地上建物鹽埕段-7535建號，（面積約3,421.92平方公尺／約1,035.13坪） 2.事實發生日:115/12/9~115/12/9 3.董",
-      "time": "2026-12-09T14:50:11+08:00"
-    },
-    {
-      "title": "4714 永捷｜公告轉換公司債受託銀行因合併變更",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:永捷創新科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:本公司國內第八次有擔保轉換公司債受託銀行 「臺灣新光商業銀行股份有限公司」因與「台新國際商業銀行股份有限公司」合併 合併後台新國際商業銀行為存續銀行、臺灣新",
-      "time": "2026-12-09T14:44:28+08:00"
-    },
-    {
-      "title": "6629 泰金-KY｜公告本公司調整配息率",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.董事會或股東會決議日期:115/12/09 2.原發放股利種類及金額:盈餘配發現金股利新台幣184,221,902元， 每股配發現金股利4.8元。 3.變更後發放股利種類及金額:盈餘配發現金股利新台幣184,221,902元， 每股配發現金股利4.79945863元。 4.變更原因:因本公司國內第二次無擔保可轉換公",
-      "time": "2026-12-09T14:42:15+08:00"
-    },
-    {
-      "title": "9930 中聯資源｜本公司將參加富邦證券舉辦之中鋼集團聯合法說會。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：15 時 15 分 3.召開法人說明會之地點：台北文創大樓(台北市信義區菸廠路88號6樓) 4.法人說明會擇要訊息：本公司業務及財務相關資訊 5.其他應敘明事項：無 完整財務業務資訊請至",
-      "time": "2026-12-09T14:41:08+08:00"
-    },
-    {
-      "title": "2890 永豐金｜永豐金控公告其與子公司115年11月合併自結損益",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:永豐金控 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:本公司;本公司100%持有之子公司 5.發生緣由:永豐金控公告其與子公司永豐銀行與京城銀行及永豐金證券115年11月 自結損益如下: 稅後 累計稅後 稅後 累計稅後 損益 損益 EPS EPS ",
-      "time": "2026-12-09T14:37:40+08:00"
-    },
-    {
-      "title": "5009 榮剛｜本公司受邀參加國票證券所舉辦之法說會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/10 1.召開法人說明會之日期：115/12/10 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：Webex線上會議 4.法人說明會擇要訊息：本公司受邀參加國票證券所舉辦之法說會 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站",
-      "time": "2026-12-09T14:34:29+08:00"
-    },
-    {
-      "title": "4577 達航科技｜本公司有價證券近期股價異常，故公告相關訊息 以利投資人區別瞭解。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理公告。 3.公司每股面額(元):10元。 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價",
-      "time": "2026-12-09T14:34:17+08:00"
-    },
-    {
-      "title": "1535 中宇｜本公司將參加富邦證券舉辦之中鋼集團聯合法說會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：台北文創大樓(台北市信義區菸廠路88號6樓) 4.法人說明會擇要訊息：本公司業務及財務相關資訊 5.其他應敘明事項：無 完整財務業務資訊請至",
-      "time": "2026-12-09T14:32:35+08:00"
-    },
-    {
-      "title": "2308 台達電｜發布本公司115年11月份業績資料",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:台達電子工業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:發布本公司115年11月份業績資料 6.因應措施:不適用 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施",
-      "time": "2026-12-09T14:31:53+08:00"
-    },
-    {
-      "title": "6757 台灣虎航｜本公司受邀參加群益金鼎證券舉辦之法人說明會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/10 1.召開法人說明會之日期：115/12/10 2.召開法人說明會之時間：15 時 00 分 3.召開法人說明會之地點：台北茹曦酒店2F（台北市松山區敦化北路100號） 4.法人說明會擇要訊息：本公司受邀參加群益金鼎證券舉辦之法人說明會，說明本公司營運概況。 ",
-      "time": "2026-12-09T14:31:03+08:00"
-    },
-    {
-      "title": "1723 中碳｜本公司將參加富邦證券舉辦之中鋼集團聯合法說會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：13 時 30 分 3.召開法人說明會之地點：台北文創大樓(台北市信義區菸廠路88號6樓) 4.法人說明會擇要訊息：本公司業務及財務相關資訊(含部分截至115年11月份之自結財務資訊) ",
-      "time": "2026-12-09T14:28:41+08:00"
-    },
-    {
-      "title": "2014 中鴻｜本公司將參加富邦證券舉辦之中鋼集團聯合法說會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/10 1.召開法人說明會之日期：115/12/10 2.召開法人說明會之時間：15 時 20 分 3.召開法人說明會之地點：台北文創大樓(台北市信義區菸廠路88號6樓) 4.法人說明會擇要訊息：本公司業務及財務相關資訊 5.其他應敘明事項：無 完整財務業務資訊請至",
-      "time": "2026-12-09T14:27:24+08:00"
-    },
-    {
-      "title": "6214 精誠｜更正本公司115年10月背書保證明細表資訊",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:精誠資訊股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:更正115年10月份背書保證之實際動支金額 6.更正資訊項目/報表名稱: 背書保證明細表資訊/ 編號0.背書保證者公司/被背書保證對象: 精誠資訊股份有限公司/",
-      "time": "2026-12-09T14:27:09+08:00"
-    },
-    {
-      "title": "1617 榮星｜本公司內部稽核主管任免案",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.人員變動別（請輸入發言人、代理發言人、重要營運主管(如:執行長、營運長、 行銷長及策略長等)、財務主管、會計主管、公司治理主管、資訊安全長、研發主管、 內部稽核主管或訴訟及非訟代理人）:內部稽核主管 2.發生變動日期:115/12/09 3.舊任者姓名、級職及簡歷:陳如君經理/本公司稽核室經理 4.新任者姓名、級職",
-      "time": "2026-12-09T14:27:08+08:00"
-    },
-    {
-      "title": "4950 金耘國際｜本公司受邀參加國票證券所舉辦之法說會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/10 1.召開法人說明會之日期：115/12/10 2.召開法人說明會之時間：15 時 30 分 3.召開法人說明會之地點：Webex線上會議 4.法人說明會擇要訊息：本公司受邀參加國票證券所舉辦之法說會 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站",
-      "time": "2026-12-09T14:26:54+08:00"
-    },
-    {
-      "title": "2362 藍天｜公告本公司註銷庫藏股減資辦理資本變更登記完成相關事宜",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.主管機關核准減資日期:115/12/08 2.辦理資本變更登記完成日期:115/12/08 3.對財務報告之影響（含實收資本額與流通在外股數之差異與對每股淨值之影響）: (1)庫藏股股份註銷減資前:本公司實收資本額為新台幣6,222,630,000元， 流通在外股數為577,999,735股，每股淨值為新台幣82.",
-      "time": "2026-12-09T14:24:17+08:00"
-    },
-    {
-      "title": "3305 昇貿｜公告本公司董事會決議第九次買回庫藏股",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.董事會決議日期:115/12/09 2.買回股份目的:轉讓股份予員工 3.買回股份種類:普通股 4.買回股份總金額上限(元):5,069,819,000 5.預定買回之期間:115/12/10~116/02/09 6.預定買回之數量(股):3,000,000 7.買回區間價格(元):85.00~152.00，公司股",
-      "time": "2026-12-09T14:21:02+08:00"
-    },
-    {
-      "title": "3032 偉訓｜公告本公司115年11月份自結合併營業收入",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:偉訓科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用。 5.發生緣由: 一、本公司115年11月份自結合併營業收入為新台幣1,078,107仟元 較去年同期增加2%。 二、累計至11月份自結合併營業收入為新台幣11,082,78",
-      "time": "2026-12-09T14:15:56+08:00"
-    },
-    {
-      "title": "1303 南亞｜本公司受邀參加永豐金證券舉辦之法人說明會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/10 1.召開法人說明會之日期：115/12/10 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：台北晶華酒店 4.法人說明會擇要訊息：本公司受邀參加永豐金證券舉辦之法人說明會，說明本公司之營運概況 5.其他應敘明事項：無 完整財務業務資",
-      "time": "2026-12-09T14:15:31+08:00"
-    },
-    {
-      "title": "3689 湧德｜本公司代子公司東莞建冠塑膠電子有限公司公告 資金貸與達「資金貸與及背書保證處理準則」 第二十二條第一項第一款之規定（更正",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/11/06 2.公開發行公司及其子公司資金貸與他人之餘額達該公開發行公司最近期財務報表 淨值百分之二十以上者: (1)接受資金貸與之公司名稱:U.D.ELECTRONIC VIETNAM COMPANY (2)與資金貸與他人公司之關係: 湧德電子股份有限公司資金貸與湧德電子股份有限公司持股100",
-      "time": "2026-12-09T14:14:14+08:00"
-    },
-    {
-      "title": "3005 神基｜新聞稿-神基十一月自結合併營收為41.63億元，年增15.00%",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:神基控股股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由: 神基控股股份有限公司(股票代碼：3005)今日(2026/12/09)公佈一百一十五年 十一月份自結合併營收為新台幣41.63億元，較去年同期的36.20億元",
-      "time": "2026-12-09T14:11:25+08:00"
-    },
-    {
-      "title": "公告本公司小型臺指期貨暨臺指選擇權週三到期契約(契約代號:202612W2)最後結算價",
-      "link": "https://www.taifex.com.tw/cht/5/futIndxFSP?commodityIds=1&start_year=2025&start_month=12&end_year=2026&end_month=12",
-      "source": "期交所·公告",
-      "category": "官方公告",
-      "summary": "公告本公司小型臺指期貨暨臺指選擇權週三到期契約(契約代號:202612W2)最後結算價",
-      "time": "2026-12-09T14:10:00+08:00"
-    },
-    {
-      "title": "2912 統一超｜公告本公司董事會通過捐贈事宜",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.捐贈原由:捐贈「財團法人千禧之愛健康基金會」辦理醫療保健社會教育之推動； 捐贈「財團法人統一超商好鄰居文教基金會」辦理社區生活改善及延續地方文化 之推動。 3.捐贈金額:「財團法人千禧之愛健康基金會」新台幣1,480萬元整； 「財團法人統一超商好鄰居文教基金會」 新台幣1,360",
-      "time": "2026-12-09T14:09:57+08:00"
-    },
-    {
-      "title": "2912 統一超｜公告本公司董事會決議發行無擔保普通公司債",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.董事會決議日期:115/12/09 2.名稱﹝XX公司第X次（有、無）擔保公司債﹞:統一超商股份有限公司無擔保普通公司債 3.是否採總括申報發行公司債(是/否):否 4.發行總額:不超過新台幣15,000佰萬元為原則，得視市場狀況分次發行。 5.每張面額:新臺幣壹佰萬元或其整倍數。 6.發行價格:依面額十足發行 7",
-      "time": "2026-12-09T14:08:49+08:00"
-    },
-    {
-      "title": "6271 同欣電｜公告民國115年度11月份本公司合併營收淨額",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:同欣電子工業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:不適用 6.因應措施:不適用 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第9款所定對股東",
-      "time": "2026-12-09T14:08:49+08:00"
-    },
-    {
-      "title": "公告本公司股票選擇權週三到期契約(契約代號:202612W2)最後結算價",
-      "link": "https://www.taifex.com.tw/cht/5/sSOFSP",
-      "source": "期交所·公告",
-      "category": "官方公告",
-      "summary": "公告本公司股票選擇權週三到期契約(契約代號:202612W2)最後結算價",
-      "time": "2026-12-09T14:08:26+08:00"
-    },
-    {
-      "title": "1437 勤益控｜公告本公司受邀參加永豐金證券舉辦之線上法人說明會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/16 1.召開法人說明會之日期：115/12/16 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：線上法人說明會 4.法人說明會擇要訊息：本公司受邀參加永豐金證券舉辦之線上法人說明會， 說明公司第三季財務概況 5.其他應敘明事項：無 完整",
-      "time": "2026-12-09T14:02:00+08:00"
-    },
-    {
-      "title": "3689 湧德｜本公司代子公司越南湧德電子有限公司公告資金貸與達 「資金貸與及背書保證處理準則」第二十二條第一項 第一款之規定。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/11/03 2.公開發行公司及其子公司資金貸與他人之餘額達該公開發行公司最近期財務報表 淨值百分之二十以上者: (1)接受資金貸與之公司名稱:U.D.ELECTRONIC VIETNAM COMPANY (2)與資金貸與他人公司之關係: 湧德電子股份有限公司資金貸與湧德電子股份有限公司持股100",
-      "time": "2026-12-09T13:59:34+08:00"
-    },
-    {
-      "title": "2029 盛餘｜公告本公司董事會決議通過設立美國子公司",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:盛餘股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由: 拓展美國業務，因應美國對外國進口商要求趨嚴，強化客戶服務 及反傾銷風險管理。 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本",
-      "time": "2026-12-09T13:57:06+08:00"
-    },
-    {
-      "title": "5701 劍湖山｜公告本公司115年11月份銀行融資額度使用情形 及未來三個月之現金收支及資金調度狀況。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:劍湖山世界股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:無 5.發生緣由:依財團法人中華民國證券櫃檯買賣中心109/03/6證櫃監字第1090200305號 函辦理 6.因應措施: 1.銀行融資額度及使用情形(單位:新台幣仟元) 銀行融",
-      "time": "2026-12-09T13:55:47+08:00"
-    },
-    {
-      "title": "3663 鑫科｜本公司將參加富邦證券舉辦之中鋼集團聯合法說會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：16 時 00 分 3.召開法人說明會之地點：台北文創大樓(台北市信義區菸廠路88號6樓) 4.法人說明會擇要訊息：本公司受邀參加富邦證券舉辦之法人說明會，向投資人說明本公司之營運狀況。",
-      "time": "2026-12-09T13:54:38+08:00"
-    },
-    {
-      "title": "7772 耀穎｜本公司受邀參加台新證券所舉辦之線上法人說明會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：線上法人說明會 4.法人說明會擇要訊息：本公司受邀參加台新證券所舉辦之線上法人說明會 5.其他應敘明事項：完整財務業務資訊請至公開資訊觀測站",
-      "time": "2026-12-09T13:53:02+08:00"
-    },
-    {
-      "title": "2235 謚源｜本公司受邀參加統一證券舉辦之線上法人說明會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/11 1.召開法人說明會之日期：115/12/11 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：本公司受邀參加統一證券舉辦之線上法說會,說明本公司概況.營運成果.研發成果 5.其他應敘明事項：無 完整",
-      "time": "2026-12-09T13:52:01+08:00"
-    },
-    {
-      "title": "2637 慧洋-KY｜本公司受邀參加永豐金證券舉辦之2026年第四季產業論壇",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/10 1.召開法人說明會之日期：115/12/10 2.召開法人說明會之時間：13 時 30 分 3.召開法人說明會之地點：台北晶華酒店4樓(台北市中山北路二段39巷3號4樓) 4.法人說明會擇要訊息：本公司受邀參加永豐金證券舉辦之2026年第四季產業論壇， 就本",
-      "time": "2026-12-09T13:46:19+08:00"
-    },
-    {
-      "title": "6016 康和證｜公告本公司115年11月份合併自結損益",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:康和綜合證券股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:公告本公司115年11月份合併自結損益: (1)11月份稅前淨損1,174,554仟元、每股損失1.52元。 (2)11月份稅後淨損1,250,550仟元、",
-      "time": "2026-12-09T13:40:23+08:00"
-    },
-    {
-      "title": "2345 智邦｜澄清12/08財訊快報對本公司之報導",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:智邦科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:財訊快報 6.報導內容: 第四季營收將進一步往上，毛利率也可望提升，全年EPS挑戰85元...。 7.發生緣由: 本公司遵循資訊揭露之規範，並未對外提出任何",
-      "time": "2026-12-09T13:17:19+08:00"
-    },
-    {
-      "title": "AI伺服器多層板升級 多層板結合HDI改寫高階板競局 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOejJ3RktSQWhtNlFvckEzQUNVY2RudW9mcjNxZW91UGpZSTBjVFRSc0NyTm41QXBVZHFzMGVRV2R3NGR4TXVhaTFwUlhEczczUngzM2JpRl9oRm1rU2o2OUJNMFgxNk94QjZESVNtWGUzek9UbkRRVENGdkJqQ3dtQXkzLS05U2FLckNsTU1B?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "AI伺服器多層板升級 多層板結合HDI改寫高階板競局 DIGITIMES",
-      "time": "2026-12-09T13:12:49+08:00"
-    },
-    {
-      "title": "市況驟變、NAND Flash現貨價跌2成；鎧俠摔- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSnRxN2FGUTlFdE5NdHNlZG9pb0dDTFBFWE9jQlQteEtRQy1xMEF5eExCd0huVENFOVNjclh1NTlTeHdBYW9GTkhzck1HWC1RNnlXMGZRMGFnc1BNbEtKWFU1VmhnZmZVRXdGcWVGUEZubFdYZWx5eTgxVkZFRmtSdG5QeWFVX3FIZzFyNVVuNzBpQQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "市況驟變、NAND Flash現貨價跌2成；鎧俠摔- 新聞 MoneyDJ",
-      "time": "2026-12-09T13:06:00+08:00"
-    },
-    {
-      "title": "3706 神達｜澄清工商時報115年12月08日報導",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:神達控股股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:工商時報 6.報導內容:美系外資預估神達2026至2028年的EPS分別為：6.34、7.95、8.97。 7.發生緣由:訊息為媒體引述外資機構之推估，本公",
-      "time": "2026-12-09T11:30:06+08:00"
-    },
-    {
-      "title": "5434 崇越｜公告說明媒體之相關報導。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:崇越科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:財訊快報 6.報導內容:財訊快報12月8日報導『法人預期崇越科技2027年營收可望延續雙位數 成長』。 7.發生緣由:報載所提有關公司營收之相關描述，係屬法",
-      "time": "2026-12-09T11:28:10+08:00"
-    },
-    {
-      "title": "2890 永豐金｜澄清媒體報導",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/09 2.公司名稱:永豐金融控股股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:經濟日報115年12月08日 6.報導內容:若以法人預估今年稅後純益416億元、盈餘分配率65% 至70%，以及公開資訊觀測站目前揭露的已發行普通股數約",
-      "time": "2026-12-09T10:38:05+08:00"
-    },
-    {
-      "title": "6139 亞翔｜代子公司亞翔系統集成科技(蘇州)股份有限公司 公告董事會決議召開2026年第二次臨時股東會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.董事會決議日期:115/12/08 2.股東臨時會召開日期:115/12/29 3.股東臨時會召開地點:蘇州工業園區方達街33號 4.召集事由一、報告事項:無 5.召集事由二、承認事項: (1).《關於簽署海外機電工程項目訂單暨關聯交易的議案》 6.召集事由三、討論事項:無 7.召集事由四、選舉事項:無 8.召集事",
-      "time": "2026-12-09T09:18:19+08:00"
-    },
-    {
-      "title": "3357 臺慶科｜本公司受邀參加群益證券投資論壇。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/10 1.召開法人說明會之日期：115/12/10 2.召開法人說明會之時間：13 時 30 分 3.召開法人說明會之地點：台北茹曦酒店 (台北市松山區敦化北路100號) 4.法人說明會擇要訊息：本公司將於2026/12/10參加群益證券投資論壇，就本公司已公布之",
-      "time": "2026-12-09T09:05:19+08:00"
-    },
-    {
-      "title": "6875 國邑*｜本公司受邀參加元大證券舉辦之法人說明會",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "符合條款第四條第XX款：12 事實發生日：115/12/16 1.召開法人說明會之日期：115/12/16 2.召開法人說明會之時間：14 時 30 分 3.召開法人說明會之地點：台北市南港區忠孝東路七段508號1樓(台北生技園區) 4.法人說明會擇要訊息：本公司受邀參加元大證券舉辦之法人說明會，說明本公司之營運成果及",
-      "time": "2026-12-09T07:29:31+08:00"
-    },
-    {
-      "title": "3489 長耀地產｜公告本公司名稱由「森寶開發股份有限公司」更名為 「長耀地產投資股份有限公司」，公告期間： 115年11月4日至116年2",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日：民國115年11月03日 2.公司名稱：長耀地產投資股份有限公司(原名：森寶開發股份有限公司) 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司名稱變更核准日期/事實發生日：民國115年11月03日 (2)公司名稱變更核准文號：經授商字第1153015",
-      "time": "2026-12-09T07:00:04+08:00"
-    },
-    {
-      "title": "6474 維夫拉克控股｜公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股 股份有限公司」，公告期間：115年11月16日至116年2月",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日：民國115年11月11日 2.公司名稱：維夫拉克控股股份有限公司(原名：華豫寧股份有限公司) 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司名稱變更核准日期/事實發生日：民國115年11月11日 (2)公司名稱變更核准文號：經授商字第11530163",
-      "time": "2026-12-09T07:00:04+08:00"
-    },
-    {
-      "title": "6870 騰雲｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日：民國115年11月04日 2.公司名稱：騰雲科技服務股份有限公司 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司面額變更核准日期/事實發生日：民國115年11月04日 (2)公司面額變更核准文號：經授商字第證櫃監字第1150006650號號函 (3)",
-      "time": "2026-12-09T07:00:04+08:00"
-    },
-    {
-      "title": "電子業、生技業開始「混血」 十年跨界交融改寫醫療供應鏈 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnk0OVpRYmMtLUVsYXVCWUNOQmU2MTBhbHVYeUJfSG1QcHRHNjZNcjNBZW9Qc1A0LUQ1V1RqZjdmclJmMkxITUtLcXozSE9hbkI4V19DVG1qeWt5VWM5cjFMS2lGNnB6aWV3czZlcmp0bXJWU29ZaVlQem9tZmRyQjQ4MDNtZ25meG16UGRB?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "電子業、生技業開始「混血」 十年跨界交融改寫醫療供應鏈 DIGITIMES",
-      "time": "2026-12-09T03:03:57+08:00"
-    },
-    {
-      "title": "DIGITIMES Today：台灣無人機出口首破百億大關| 反壟斷論述再成黃仁勳原罪| Nvidia法務長論證華為威脅超大 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjYyWVA1RUNfUTNRaEdWZDJVU3ZMTnJ2ajdYOHJJRUpDYmtJUGJORXJ2OEszZHJLcUVSSEs2aTVzbWhkdWF0MHh0TEtjQllKTWltUjhTc1B0UHhELU1TS2U3eUtnS2VqNmI0QUN1b1Y5ZWhrM2piWTQ0N3VxVlNQNjhteFhDV2ZSU3l4Vk1R?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "DIGITIMES Today：台灣無人機出口首破百億大關| 反壟斷論述再成黃仁勳原罪| Nvidia法務長論證華為威脅超大 DIGITIMES",
-      "time": "2026-12-09T03:01:22+08:00"
-    },
-    {
-      "title": "臺灣證券交易所榮獲115年國家永續發展獎",
-      "link": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a7b01d20016",
+      "title": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集",
+      "link": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a0779230009",
       "source": "證交所·新聞",
       "category": "官方公告",
       "summary": "",
-      "time": "2026-12-09T00:00:00+08:00"
-    },
-    {
-      "title": "115年12月10日除息影響加權股價指數",
-      "link": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a2332e3000d",
-      "source": "證交所·新聞",
-      "category": "官方公告",
-      "summary": "",
-      "time": "2026-12-09T00:00:00+08:00"
-    },
-    {
-      "title": "貝爾威勒(證券代號：7861)等六檔證券採競價拍賣方式辦理承銷，於12月9日順利完成",
-      "link": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a259da405a0005",
-      "source": "證交所·新聞",
-      "category": "官方公告",
-      "summary": "",
-      "time": "2026-12-09T00:00:00+08:00"
-    },
-    {
-      "title": "證交所持續推動2026年「地球特攻隊」永續行動 「綠林復甦日」共植未來 攜手種下200棵臺灣原生流蘇樹",
-      "link": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2590c61e1075f",
-      "source": "證交所·新聞",
-      "category": "官方公告",
-      "summary": "",
-      "time": "2026-12-09T00:00:00+08:00"
-    },
-    {
-      "title": "116年股東會事前登記之「單一憑證IC卡設定作業」，提醒上市公司自115年12月14日起於時限內完成相關設定",
-      "link": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a258e1efd3075b",
-      "source": "證交所·新聞",
-      "category": "官方公告",
-      "summary": "",
-      "time": "2026-12-09T00:00:00+08:00"
+      "time": "2026-12-10T00:00:00+08:00"
     }
   ]
 }
